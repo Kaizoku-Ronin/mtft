@@ -303,7 +303,7 @@ def fwht(a: np.ndarray) -> np.ndarray:
 
 def landscape(r: float = 230.0, quantity: str = "energy", central: bool = True, lmax: float = LMAX) -> np.ndarray:
     """The energy ("energy") or a pin ("pin 1", "pin tau") of every twist at once, indexed by the twist's 26 bits.  Entry 0, the
-    untwisted O, is nan.  2²⁶ doubles: 512 MB, and about 30 s."""
+    untwisted O, is nan.  2²⁶ doubles: 512 MB, and 10 to 15 s (measured, wave 9)."""
     _, Y, _ = classes(lmax)
     if quantity == "energy":
         w, t = energy_weights(r, lmax)
@@ -396,6 +396,31 @@ def _V_and_grad(D: np.ndarray, r: float, tau: complex, gradient: bool = True) ->
             S0[i] = math.pi * si / 2 - 1
     k = -32 * _cv(r)
     return float(k * integrate(TG ** -4 * S0 * D)), float(k * integrate(TG ** -4 * Sx * D)), float(k * integrate(TG ** -4 * Sy * D))
+
+
+@lru_cache(maxsize=8)
+def gradient_kernels(r: float = 230.0) -> tuple:
+    """(S_x, S_y) on the grid: the derivatives of the torus sum S₀ along Re τ and Im τ at the pattern, summed directly up to
+    t̃ = 4 and zero above, where the continuum value does not depend on τ.  −32 (4π/1536 r R⁶) ∫ t̃⁻⁴ S_x,y D dt̃ is ∇V (FF-14 T4);
+    with h in place of D it is the pull of one geodesic (``symmetries.pull_weights``)."""
+    from mtft.matter import twist_costs as TC
+    tau = TC.tau()
+    m, n, w2 = TC.windings(NW, tau)
+    ev = np.rint(n).astype(int) % 2 == 0
+    m, n, w2 = m[ev], n[ev], w2[ev]
+    x, y = tau.real, tau.imag
+    dx = 2 * n * (m + n * x) / y
+    dy = (2 * n * n * y * y - ((m + n * x) ** 2 + n * n * y * y)) / (y * y)
+    s = 4 * R2(r) * TG
+    Sx, Sy = np.zeros(len(TG)), np.zeros(len(TG))
+    for i, si in enumerate(s):
+        if TG[i] <= SWITCH:
+            e = np.exp(-w2 / si)
+            Sx[i] = (-dx / si * e).sum()
+            Sy[i] = (-dy / si * e).sum()
+    Sx.setflags(write=False)
+    Sy.setflags(write=False)
+    return Sx, Sy
 
 
 def hold(D: np.ndarray, r: float = 230.0, eps: float = 1e-4) -> dict:

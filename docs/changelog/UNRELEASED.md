@@ -80,3 +80,14 @@ Everything after v1.0.0 shipped in v1.1.0 ([release notes](CHANGELOG_v110.md)). 
   the W₁₄₃ gate, the area against 48π, and convergence against tables frozen from meshes of 143,448 and 283,719 nodes
   (`surface/_data/zero_mode_reference.json`). The caveat that heights vanishing at a cusp need the fine meshes is gated as a caveat.
 - Ledger entry `docs/tools/ZM01_ZERO_MODE.md` (off the puzzle map); tests `test_zm01_zero_mode.py` (two of them slow).
+
+## Wave 15 (2026-11-28): the eight symmetries of the twists
+
+- `mtft.lines.symmetries` (TS-01): G = ⟨W₁₁, W₁₃, R⟩ ≅ (ℤ/2)³ on twists and on class bits (the transpose); the 16 stabilisers and
+  the number of twists with each, by Möbius inversion and by tables over all 2²⁶ twists, with `mtft.thetachar`'s census as a third
+  route; the twists that keep CP at the home; the lowest orbits of a landscape; the systoles' permutations, the systole pattern of a
+  class and the least wall per pattern; the pull of each geodesic on τ; the 20 fixed points of W₁₄₃ with their forms and genus
+  signs, and for a W₁₄₃-fixed twist its signs there, the Lefschetz split and the Arf parity; FF-26's charge table of the flip's two
+  lifts. `twist_energy` gains `gradient_kernels`; its landscape's timing note now says 10 to 15 s. From records FF-21, FF-22, FF-25
+  and FF-26. FF-25's table of first vacua leaves out two orbits below its ninth row; the tool lists them.
+- Ledger entry `docs/tools/TS01_TWIST_SYMMETRIES.md` (off the puzzle map); tests `test_ts01_symmetries.py` (three of them slow).

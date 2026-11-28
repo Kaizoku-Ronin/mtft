@@ -26,6 +26,10 @@ Layers, with their claim classes:
                           exact within its radius; the systole band; one-way bottleneck costs (WL-01)
   twist_energy EXACT*     the relative heat trace D_ζ of a twist, and the energy and pins it gives, for one twist or all
                           2²⁶ by the Walsh–Hadamard transform; the depth bands; the hold (TE-01; *within VE-01's model)
+  symmetries   EXACT*     the eight symmetries ⟨W₁₁, W₁₃, R⟩ on twists and classes; stabilisers and their census by
+                          two routes (and thetachar's as a third); the systole pattern and pull of a class; the 20 fixed
+                          points of W₁₄₃ and a fixed twist's signs there, with the Lefschetz split and the Arf parity (TS-01;
+                          *the pull within VE-01's model)
 
 Provenance: the Modular Plane lab, records MP12 to MP14 (12 November 2026); the lab's scripts and
 number files are preserved under ``studies/lines_2026nov/``.  What this is and is not: mathematics
@@ -45,11 +49,12 @@ from . import (
     lorenz,
     periods,
     rademacher,
+    symmetries,
     table,
     twist_energy,
     twists,
     walls,
 )
 
-__all__ = ["closed", "crossings", "cutting", "darts", "genus", "intersection", "involutions", "lorenz", "periods", "rademacher", "table",
-           "twist_energy", "twists", "walls"]
+__all__ = ["closed", "crossings", "cutting", "darts", "genus", "intersection", "involutions", "lorenz", "periods", "rademacher",
+           "symmetries", "table", "twist_energy", "twists", "walls"]
