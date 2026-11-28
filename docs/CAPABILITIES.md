@@ -45,6 +45,7 @@ reviews to detect modules missing from this index.
 | [`mtft.exception_spectrum`](../src/mtft/exception_spectrum.py) | mtft.exception_spectrum — the Exception-Spacing Curvature Law (v0.19.0). | `K_from_AB`, `K_atoms`, `K_marked_set`, `two_exception_C` (+5 more in source) |
 | [`mtft.expansion`](../src/mtft/expansion.py) | mtft.expansion — the remainder hierarchy, and safe extraction | `incident_couplings`, `channels_A`, `channels_C`, `channels_C3` (+12 more in source) |
 | [`mtft.falsify`](../src/mtft/falsify.py) | MTFT Falsifiability Engine | `Prediction`, `CouplingShift`, `coupling_shift`, `coupling_shift_table` (+6 more in source) |
+| [`mtft.forecasts`](../src/mtft/forecasts.py) | mtft.forecasts — the forecast ledger of the MTFT records FF-21 to FF-35: every registered forecast with its probability and | `records`, `record`, `forecasts`, `brier` (+6 more in source) |
 | [`mtft.forms`](../src/mtft/forms.py) | Modular forms relevant to MTFT. | `nome`, `nome_array`, `dedekind_eta`, `dedekind_eta_array` (+7 more in source) |
 | [`mtft.gl2_peel`](../src/mtft/gl2_peel.py) | mtft.gl2_peel — the GL(2) peel of f1 = 143a1: BSD rank from the skeleton. | `conductor_certificate`, `ap_point_count`, `lamf_sieve`, `S_direct` (+3 more in source) |
 | [`mtft.hardy_ramanujan`](../src/mtft/hardy_ramanujan.py) | mtft.hardy_ramanujan — an orthodox end-to-end benchmark (v0.20.0). | `psi_direct`, `psi_modular`, `modularity_residual`, `layers` (+3 more in source) |

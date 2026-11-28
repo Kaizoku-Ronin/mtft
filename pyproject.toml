@@ -47,7 +47,7 @@ Documentation = "https://github.com/Kaizoku-Ronin/mtft#readme"
 where = ["src"]
 
 [tool.setuptools.package-data]
-mtft = ["mtft_legend.md"]
+mtft = ["mtft_legend.md", "_data/*.json"]
 "mtft.canonical" = ["_data/*.txt"]
 "mtft.boundary" = ["_data/*.txt"]
 "mtft.periods" = ["_data/*.json", "_data/*.txt"]

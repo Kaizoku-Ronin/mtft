@@ -1,0 +1,978 @@
+{
+ "_about": "Every registered forecast of the MTFT records FF-21 to FF-35 (MTFT Python project, claude/experiments/), transcribed by hand on 28 Nov 2026 from each record's forecast table and results section for mtft.forecasts (FC-01). outcome 1: the forecast event happened; 0: it did not. 'stated' is the record's own tally and, where it prints one, its Brier score.",
+ "records": {
+  "FF-21": {
+   "title": "is the twist landscape a Marx bank?",
+   "path": "claude/experiments/FF21_Marx_Plan.md",
+   "registered": "2026-11-23 19:13:28 EST",
+   "results_appended": "2026-11-23 19:31:47 EST",
+   "forecasts": [
+    {
+     "id": "F1",
+     "p": 0.9,
+     "outcome": 1
+    },
+    {
+     "id": "F2",
+     "p": 0.8,
+     "outcome": 1
+    },
+    {
+     "id": "F3",
+     "p": 0.8,
+     "outcome": 0
+    },
+    {
+     "id": "F4",
+     "p": 0.75,
+     "outcome": 1
+    },
+    {
+     "id": "F5",
+     "p": 0.65,
+     "outcome": 1
+    },
+    {
+     "id": "F6",
+     "p": 0.8,
+     "outcome": 1
+    },
+    {
+     "id": "F7",
+     "p": 0.55,
+     "outcome": 0
+    },
+    {
+     "id": "F8",
+     "p": 0.7,
+     "outcome": 1
+    },
+    {
+     "id": "F9",
+     "p": 0.3,
+     "outcome": 0
+    },
+    {
+     "id": "F10",
+     "p": 0.85,
+     "outcome": 1
+    }
+   ],
+   "stated": {
+    "hits": 7,
+    "n": 10,
+    "words": "Seven of ten forecasts hit, F3 and F7 missed, and F9, forecast at 0.3, did not happen (mean Brier score 0.14)",
+    "brier": 0.14
+   }
+  },
+  "FF-22": {
+   "title": "why the systoles pair",
+   "path": "claude/experiments/FF22_Pairs_Plan.md",
+   "registered": "2026-11-23 20:36:47 EST",
+   "results_appended": "2026-11-23 20:44:39 EST",
+   "forecasts": [
+    {
+     "id": "F1",
+     "p": 0.97,
+     "outcome": 1
+    },
+    {
+     "id": "F2",
+     "p": 0.85,
+     "outcome": 1
+    },
+    {
+     "id": "F3",
+     "p": 0.8,
+     "outcome": 1
+    },
+    {
+     "id": "F4",
+     "p": 0.9,
+     "outcome": 1
+    },
+    {
+     "id": "F5",
+     "p": 0.7,
+     "outcome": 1
+    },
+    {
+     "id": "F6",
+     "p": 0.5,
+     "outcome": 0
+    },
+    {
+     "id": "F7",
+     "p": 0.5,
+     "outcome": 0
+    },
+    {
+     "id": "F8",
+     "p": 0.5,
+     "outcome": 0
+    }
+   ],
+   "stated": {
+    "hits": 5,
+    "n": 8,
+    "words": "Five of eight forecasts hit; F6, F7 and F8 missed (mean Brier score 0.11)",
+    "brier": 0.11
+   }
+  },
+  "FF-23": {
+   "title": "is gravity's seat the fourth sector?",
+   "path": "claude/experiments/FF23_Seat_Plan.md",
+   "registered": "2026-11-23 21:02:53 EST",
+   "results_appended": "2026-11-23 21:08:54 EST",
+   "forecasts": [
+    {
+     "id": "F1",
+     "p": 0.9,
+     "outcome": 1
+    },
+    {
+     "id": "F2",
+     "p": 0.85,
+     "outcome": 1
+    },
+    {
+     "id": "F3",
+     "p": 0.95,
+     "outcome": 1
+    },
+    {
+     "id": "F4",
+     "p": 0.95,
+     "outcome": 1
+    },
+    {
+     "id": "F5",
+     "p": 0.95,
+     "outcome": 1
+    },
+    {
+     "id": "F6",
+     "p": 0.9,
+     "outcome": 0
+    }
+   ],
+   "stated": {
+    "hits": 5,
+    "n": 6,
+    "words": "Forecasts: 5 of 6.",
+    "brier": null
+   },
+   "notes": {
+    "F6": "missed as registered: the signs are -1 but to 8e-5, not 1e-15"
+   }
+  },
+  "FF-24": {
+   "title": "the graviton's tower on the curve, seat by seat",
+   "path": "claude/experiments/FF24_Graviton_Tower_Plan.md",
+   "registered": "2026-11-25 08:47:58 EST",
+   "results_appended": null,
+   "forecasts": [
+    {
+     "id": "F1",
+     "p": 0.9,
+     "outcome": 1
+    },
+    {
+     "id": "F2",
+     "p": 0.9,
+     "outcome": 1
+    },
+    {
+     "id": "F3",
+     "p": 0.85,
+     "outcome": 1
+    },
+    {
+     "id": "F4",
+     "p": 0.7,
+     "outcome": 1
+    },
+    {
+     "id": "F5",
+     "p": 0.8,
+     "outcome": 1
+    },
+    {
+     "id": "F6",
+     "p": 0.8,
+     "outcome": 1
+    },
+    {
+     "id": "F7",
+     "p": 0.8,
+     "outcome": 1
+    },
+    {
+     "id": "F8",
+     "p": 0.85,
+     "outcome": 1
+    },
+    {
+     "id": "F9",
+     "p": 0.6,
+     "outcome": 1
+    },
+    {
+     "id": "A1-F1",
+     "p": 0.85,
+     "outcome": 1
+    },
+    {
+     "id": "A1-F2",
+     "p": 0.65,
+     "outcome": 1
+    },
+    {
+     "id": "A1-F3",
+     "p": 0.6,
+     "outcome": 1
+    },
+    {
+     "id": "A1-F4",
+     "p": 0.8,
+     "outcome": 1
+    }
+   ],
+   "stated": {
+    "hits": 13,
+    "n": 13,
+    "words": "Forecasts: 9 of 9, and 4 of 4 in A1.",
+    "brier": null
+   },
+   "addendum": "A1 registered 2026-11-25 08:58:37 EST"
+  },
+  "FF-25": {
+   "title": "the price of breaking the mirror",
+   "path": "claude/experiments/FF25_Mirror_Price_Plan.md",
+   "registered": "2026-11-25 09:28:50 EST",
+   "results_appended": null,
+   "forecasts": [
+    {
+     "id": "F1",
+     "p": 0.95,
+     "outcome": 1
+    },
+    {
+     "id": "F2",
+     "p": 0.75,
+     "outcome": 1
+    },
+    {
+     "id": "F3",
+     "p": 0.55,
+     "outcome": 1
+    },
+    {
+     "id": "F4",
+     "p": 0.9,
+     "outcome": 1
+    },
+    {
+     "id": "F5",
+     "p": 0.75,
+     "outcome": 0
+    },
+    {
+     "id": "F6",
+     "p": 0.65,
+     "outcome": 1
+    },
+    {
+     "id": "F7",
+     "p": 0.5,
+     "outcome": 0
+    },
+    {
+     "id": "F8",
+     "p": 0.8,
+     "outcome": 1
+    },
+    {
+     "id": "F9",
+     "p": 0.85,
+     "outcome": 1
+    },
+    {
+     "id": "F10",
+     "p": 0.9,
+     "outcome": 0
+    },
+    {
+     "id": "F11",
+     "p": 0.7,
+     "outcome": 1
+    }
+   ],
+   "stated": {
+    "hits": 8,
+    "n": 11,
+    "words": "Forecasts: 8 of 11.",
+    "brier": null
+   },
+   "notes": {
+    "F10": "missed as registered (aliasing in a 128-point sum); fixed post-run"
+   }
+  },
+  "FF-26": {
+   "title": "the Fricke flip on fermions",
+   "path": "claude/experiments/FF26_Fricke_Flip_Plan.md",
+   "registered": "2026-11-25 10:52:10 EST",
+   "results_appended": null,
+   "forecasts": [
+    {
+     "id": "F1",
+     "p": 0.95,
+     "outcome": 1
+    },
+    {
+     "id": "F2",
+     "p": 0.85,
+     "outcome": 1
+    },
+    {
+     "id": "F3",
+     "p": 0.9,
+     "outcome": 1
+    },
+    {
+     "id": "F4",
+     "p": 0.6,
+     "outcome": 1
+    },
+    {
+     "id": "F5",
+     "p": 0.8,
+     "outcome": 1
+    },
+    {
+     "id": "F6",
+     "p": 0.75,
+     "outcome": 1
+    },
+    {
+     "id": "F7",
+     "p": 0.8,
+     "outcome": 0
+    },
+    {
+     "id": "F8",
+     "p": 0.6,
+     "outcome": 1
+    },
+    {
+     "id": "F9",
+     "p": 0.55,
+     "outcome": 1
+    },
+    {
+     "id": "F10",
+     "p": 0.5,
+     "outcome": 1
+    },
+    {
+     "id": "F11",
+     "p": 0.9,
+     "outcome": 1
+    },
+    {
+     "id": "F12",
+     "p": 0.85,
+     "outcome": 1
+    }
+   ],
+   "stated": {
+    "hits": 11,
+    "n": 12,
+    "words": "Forecasts: 11 of 12.",
+    "brier": null
+   },
+   "notes": {
+    "F7": "missed as run (sign of eight lower-left entries); agrees post-run",
+    "F6": "the record says F6 was a check, not a forecast"
+   }
+  },
+  "FF-27": {
+   "title": "the R-rotation on the ledger's spectrum",
+   "path": "claude/experiments/FF27_R_Rotation_Plan.md",
+   "registered": "2026-11-25 11:48:57 EST",
+   "results_appended": null,
+   "forecasts": [
+    {
+     "id": "F1",
+     "p": 0.9,
+     "outcome": 1
+    },
+    {
+     "id": "F2",
+     "p": 0.9,
+     "outcome": 1
+    },
+    {
+     "id": "F3",
+     "p": 0.8,
+     "outcome": 1
+    },
+    {
+     "id": "F4",
+     "p": 0.85,
+     "outcome": 1
+    },
+    {
+     "id": "F5",
+     "p": 0.9,
+     "outcome": 1
+    },
+    {
+     "id": "F6",
+     "p": 0.6,
+     "outcome": 0
+    },
+    {
+     "id": "F7",
+     "p": 0.85,
+     "outcome": 1
+    },
+    {
+     "id": "F8",
+     "p": 0.85,
+     "outcome": 1
+    }
+   ],
+   "stated": {
+    "hits": 7,
+    "n": 8,
+    "words": "Forecasts: 7 of 8.",
+    "brier": null
+   }
+  },
+  "FF-28": {
+   "title": "the heights of the dots",
+   "path": "claude/experiments/FF28_Heights_Plan.md",
+   "registered": "2026-11-25 14:03:45 EST",
+   "results_appended": null,
+   "forecasts": [
+    {
+     "id": "F1",
+     "p": 0.97,
+     "outcome": 1
+    },
+    {
+     "id": "F2",
+     "p": 0.9,
+     "outcome": 1
+    },
+    {
+     "id": "F3",
+     "p": 0.6,
+     "outcome": 1
+    },
+    {
+     "id": "F4",
+     "p": 0.75,
+     "outcome": 1
+    },
+    {
+     "id": "F5",
+     "p": 0.7,
+     "outcome": 1
+    },
+    {
+     "id": "F6",
+     "p": 0.8,
+     "outcome": 1
+    },
+    {
+     "id": "F7",
+     "p": 0.7,
+     "outcome": 1
+    },
+    {
+     "id": "F8",
+     "p": 0.7,
+     "outcome": 1
+    },
+    {
+     "id": "F9",
+     "p": 0.65,
+     "outcome": 1
+    },
+    {
+     "id": "F10",
+     "p": 0.7,
+     "outcome": 1
+    }
+   ],
+   "stated": {
+    "hits": 10,
+    "n": 10,
+    "words": "Forecasts: 10 of 10 (mean Brier score 0.08)",
+    "brier": 0.08
+   }
+  },
+  "FF-29": {
+   "title": "the light families' tails with the heights on",
+   "path": "claude/experiments/FF29_Tails_Plan.md",
+   "registered": "2026-11-25 18:48:30 EST",
+   "results_appended": null,
+   "forecasts": [
+    {
+     "id": "F1",
+     "p": 0.9,
+     "outcome": 1
+    },
+    {
+     "id": "F2",
+     "p": 0.8,
+     "outcome": 1
+    },
+    {
+     "id": "F3",
+     "p": 0.85,
+     "outcome": 1
+    },
+    {
+     "id": "F4",
+     "p": 0.7,
+     "outcome": 1
+    },
+    {
+     "id": "F5",
+     "p": 0.97,
+     "outcome": 1
+    },
+    {
+     "id": "F6",
+     "p": 0.9,
+     "outcome": 1
+    },
+    {
+     "id": "F7",
+     "p": 0.85,
+     "outcome": 1
+    },
+    {
+     "id": "F8",
+     "p": 0.5,
+     "outcome": 1
+    },
+    {
+     "id": "F9",
+     "p": 0.8,
+     "outcome": 1
+    },
+    {
+     "id": "F10",
+     "p": 0.85,
+     "outcome": 1
+    }
+   ],
+   "stated": {
+    "hits": 10,
+    "n": 10,
+    "words": "Forecasts: 10 of 10 (mean Brier score 0.05)",
+    "brier": 0.05
+   },
+   "notes": {
+    "_": "FF-30's appended correction keeps the tally at 10 of 10"
+   }
+  },
+  "FF-30": {
+   "title": "does an order-one top survive the Higgs lever?",
+   "path": "claude/experiments/FF30_Top_Lever_Plan.md",
+   "registered": "2026-11-25 19:22:05 EST",
+   "results_appended": null,
+   "forecasts": [
+    {
+     "id": "F1",
+     "p": 0.85,
+     "outcome": 1
+    },
+    {
+     "id": "F2",
+     "p": 0.7,
+     "outcome": 1
+    },
+    {
+     "id": "F3",
+     "p": 0.8,
+     "outcome": 1
+    },
+    {
+     "id": "F4",
+     "p": 0.65,
+     "outcome": 1
+    },
+    {
+     "id": "F5",
+     "p": 0.7,
+     "outcome": 1
+    },
+    {
+     "id": "F6",
+     "p": 0.75,
+     "outcome": 0
+    },
+    {
+     "id": "F7",
+     "p": 0.6,
+     "outcome": 1
+    },
+    {
+     "id": "F8",
+     "p": 0.85,
+     "outcome": 1
+    },
+    {
+     "id": "F9",
+     "p": 0.9,
+     "outcome": 1
+    },
+    {
+     "id": "F10",
+     "p": 0.8,
+     "outcome": 1
+    }
+   ],
+   "stated": {
+    "hits": 9,
+    "n": 10,
+    "words": "Forecasts: 9 of 10 (mean Brier score 0.12)",
+    "brier": 0.12
+   }
+  },
+  "FF-31": {
+   "title": "can the heights split the Higgs profiles?",
+   "path": "claude/experiments/FF31_Higgs_Split_Plan.md",
+   "registered": "2026-11-26 15:46:04 EST",
+   "results_appended": null,
+   "forecasts": [
+    {
+     "id": "F1",
+     "p": 0.8,
+     "outcome": 1
+    },
+    {
+     "id": "F2",
+     "p": 0.7,
+     "outcome": 1
+    },
+    {
+     "id": "F3",
+     "p": 0.5,
+     "outcome": 1
+    },
+    {
+     "id": "F4",
+     "p": 0.6,
+     "outcome": 1
+    },
+    {
+     "id": "F5",
+     "p": 0.6,
+     "outcome": 0
+    },
+    {
+     "id": "F6",
+     "p": 0.75,
+     "outcome": 1
+    },
+    {
+     "id": "F7",
+     "p": 0.6,
+     "outcome": 0
+    },
+    {
+     "id": "F8",
+     "p": 0.85,
+     "outcome": 0
+    },
+    {
+     "id": "F9",
+     "p": 0.65,
+     "outcome": 1
+    },
+    {
+     "id": "F10",
+     "p": 0.7,
+     "outcome": 0
+    }
+   ],
+   "stated": {
+    "hits": 6,
+    "n": 10,
+    "words": "Forecasts: 6 of 10 (mean Brier score 0.27)",
+    "brier": 0.27
+   },
+   "notes": {
+    "F8": "no, as run: a search failure at one point; 200 starts after the run agree"
+   }
+  },
+  "FF-32": {
+   "title": "the Higgs zero mode on the whole curve",
+   "path": "claude/experiments/FF32_Higgs_Zero_Mode_Plan.md",
+   "registered": "2026-11-26 19:59:56 EST",
+   "results_appended": "2026-11-26 23:09:44 EST",
+   "forecasts": [
+    {
+     "id": "F1",
+     "p": 0.8,
+     "outcome": 0
+    },
+    {
+     "id": "F2",
+     "p": 0.85,
+     "outcome": 1
+    },
+    {
+     "id": "F3",
+     "p": 0.7,
+     "outcome": 0
+    },
+    {
+     "id": "F4",
+     "p": 0.45,
+     "outcome": 1
+    },
+    {
+     "id": "F5",
+     "p": 0.6,
+     "outcome": 0
+    },
+    {
+     "id": "F6",
+     "p": 0.75,
+     "outcome": 0
+    },
+    {
+     "id": "F7",
+     "p": 0.6,
+     "outcome": 1
+    },
+    {
+     "id": "F8",
+     "p": 0.6,
+     "outcome": 1
+    },
+    {
+     "id": "F9",
+     "p": 0.9,
+     "outcome": 0
+    },
+    {
+     "id": "F10",
+     "p": 0.7,
+     "outcome": 0
+    }
+   ],
+   "stated": {
+    "hits": 4,
+    "n": 10,
+    "words": "Forecasts: 4 of 10 (mean Brier score 0.40)",
+    "brier": 0.4
+   },
+   "notes": {
+    "F7, F8": "outcomes inferred: the record says 4 of 10 and names F1, F3, F5, F6, F9, F10 as misses"
+   }
+  },
+  "FF-33": {
+   "title": "the flavour fit with the two-dimensional lever",
+   "path": "claude/experiments/FF33_Full_Fit_Plan.md",
+   "registered": "2026-11-27 00:50:57 EST",
+   "results_appended": "2026-11-27 05:20:06 EST",
+   "forecasts": [
+    {
+     "id": "F1",
+     "p": 0.95,
+     "outcome": 1
+    },
+    {
+     "id": "F2",
+     "p": 0.75,
+     "outcome": 1
+    },
+    {
+     "id": "F3",
+     "p": 0.5,
+     "outcome": 1
+    },
+    {
+     "id": "F4",
+     "p": 0.6,
+     "outcome": 1
+    },
+    {
+     "id": "F5",
+     "p": 0.3,
+     "outcome": 1
+    },
+    {
+     "id": "F6",
+     "p": 0.45,
+     "outcome": 1
+    },
+    {
+     "id": "F7",
+     "p": 0.6,
+     "outcome": 0
+    },
+    {
+     "id": "F8",
+     "p": 0.75,
+     "outcome": 1
+    },
+    {
+     "id": "F9",
+     "p": 0.7,
+     "outcome": 0
+    },
+    {
+     "id": "F10",
+     "p": 0.5,
+     "outcome": 1
+    }
+   ],
+   "stated": {
+    "hits": 8,
+    "n": 10,
+    "words": "outcome column of its forecast table; \"The forecasts' Brier score is 0.243\"",
+    "brier": 0.243
+   }
+  },
+  "FF-34": {
+   "title": "lifting the pairs at the cusp",
+   "path": "claude/experiments/FF34_Pair_Mass_Plan.md",
+   "registered": null,
+   "results_appended": null,
+   "forecasts": [
+    {
+     "id": "F1",
+     "p": 0.45,
+     "outcome": 0
+    },
+    {
+     "id": "F2",
+     "p": 0.25,
+     "outcome": 0
+    },
+    {
+     "id": "F3",
+     "p": 0.5,
+     "outcome": 1
+    },
+    {
+     "id": "F4",
+     "p": 0.6,
+     "outcome": 1
+    },
+    {
+     "id": "F5",
+     "p": 0.4,
+     "outcome": 1
+    },
+    {
+     "id": "F6",
+     "p": 0.3,
+     "outcome": 1
+    },
+    {
+     "id": "F7",
+     "p": 0.15,
+     "outcome": 0
+    },
+    {
+     "id": "F8",
+     "p": 0.55,
+     "outcome": 0
+    },
+    {
+     "id": "F9",
+     "p": 0.6,
+     "outcome": 1
+    },
+    {
+     "id": "F10",
+     "p": 0.5,
+     "outcome": 0
+    }
+   ],
+   "stated": {
+    "hits": 5,
+    "n": 10,
+    "words": "outcome column of its forecast table; \"The Brier score is 0.226\"",
+    "brier": 0.226
+   }
+  },
+  "FF-35": {
+   "title": "a third height for the matter stacks",
+   "path": "claude/experiments/FF35_Third_Height_Plan.md",
+   "registered": "2026-11-27 21:54:22 EST",
+   "results_appended": "2026-11-27 23:22:33 EST",
+   "forecasts": [
+    {
+     "id": "F1",
+     "p": 0.55,
+     "outcome": 0
+    },
+    {
+     "id": "F2",
+     "p": 0.6,
+     "outcome": 1
+    },
+    {
+     "id": "F3",
+     "p": 0.3,
+     "outcome": 0
+    },
+    {
+     "id": "F4",
+     "p": 0.55,
+     "outcome": 1
+    },
+    {
+     "id": "F5",
+     "p": 0.5,
+     "outcome": 1
+    },
+    {
+     "id": "F6",
+     "p": 0.55,
+     "outcome": 1
+    },
+    {
+     "id": "F7",
+     "p": 0.4,
+     "outcome": 1
+    },
+    {
+     "id": "F8",
+     "p": 0.4,
+     "outcome": 1
+    },
+    {
+     "id": "F9",
+     "p": 0.7,
+     "outcome": 1
+    },
+    {
+     "id": "F10",
+     "p": 0.7,
+     "outcome": 0
+    }
+   ],
+   "stated": {
+    "hits": 7,
+    "n": 10,
+    "words": "outcome column of its forecast table; \"The Brier score is 0.251\"",
+    "brier": 0.251
+   },
+   "notes": {
+    "F5": "yes (0.530), though T3 then fails S1 there"
+   }
+  }
+ }
+}

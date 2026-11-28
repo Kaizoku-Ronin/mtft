@@ -115,3 +115,12 @@ Everything after v1.0.0 shipped in v1.1.0 ([release notes](CHANGELOG_v110.md)). 
   frontier; FF-35's fit and its R1 table. With the frozen tails the bound reproduces FF-30's two-profile y_t,max at all four points.
   From records FF-29 to FF-31 and FF-33 to FF-35.
 - Ledger entry `docs/tools/FO01_FLAVOUR_FLOORS.md` (off the puzzle map); tests `test_fo01_flavour_floors.py`.
+
+## Wave 18 (2026-11-28): the forecast ledger
+
+- `mtft.forecasts` (FC-01): all 148 registered forecasts of the records FF-21 to FF-35, frozen with each record's path, times, own
+  tally and notes (`_data/ff_forecasts.json`). Each record's score is checked against its own words, and every tally and printed
+  Brier score is reproduced. For the whole ledger it gives the Brier score against two baselines, a calibration table, Murphy's
+  decomposition and the running score. On the whole: Brier 0.166 against 0.173 for the base rate and 0.25 for a coin, and
+  underconfident by 0.07.
+- Ledger entry `docs/tools/FC01_FORECASTS.md` (off the puzzle map); tests `test_fc01_forecasts.py`.
