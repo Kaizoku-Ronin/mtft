@@ -71,3 +71,12 @@ Everything after v1.0.0 shipped in v1.1.0 ([release notes](CHANGELOG_v110.md)). 
   form of a vacuum's pairs and its four directions (72, 42, 24, 12 in the jet vacuum; T′ alone lifts all 108 pairs); the parity rule
   at a Fricke point. From record FF-28.
 - Ledger entry `docs/tools/HT01_HEIGHTS.md` (off the puzzle map); tests `test_ht01_heights.py`.
+
+## Wave 14 (2026-11-28): the Higgs on the curve
+
+- `mtft.surface.zero_mode` (ZM-01): the Higgs zero mode on X₀(143) with a height on its line, by the cusp-extended variational solve
+  of FF-32 and FF-33; `ZeroModeSolver.solve(c, A)` returns the lever η and the home value C. A height moves the Higgs onto the zeros
+  of the line's height difference. NUMERICAL, one route: its checks are the port against the lab's library, the zero-height limit,
+  the W₁₄₃ gate, the area against 48π, and convergence against tables frozen from meshes of 143,448 and 283,719 nodes
+  (`surface/_data/zero_mode_reference.json`). The caveat that heights vanishing at a cusp need the fine meshes is gated as a caveat.
+- Ledger entry `docs/tools/ZM01_ZERO_MODE.md` (off the puzzle map); tests `test_zm01_zero_mode.py` (two of them slow).

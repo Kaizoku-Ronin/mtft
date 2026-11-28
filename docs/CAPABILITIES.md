@@ -353,6 +353,7 @@ reviews to detect modules missing from this index.
 | [`mtft.surface.spin_circle`](../src/mtft/surface/spin_circle.py) | INT-02 (SC7-01, Astra 2026-09-16): the spin circle bundle P = S(S0) -> X0(143) and rank-one local systems on it. | `commutator_word`, `seifert_relators`, `fox_row`, `low_cohomology` (+6 more in source) |
 | [`mtft.surface.transport`](../src/mtft/surface/transport.py) | mtft.surface.transport — EXACT Hecke / Atkin-Lehner transport onto the cycle lattice. | `egcd`, `lift_dart`, `cusp_class`, `atkin_lehner_matrix` (+4 more in source) |
 | [`mtft.surface.yukawa`](../src/mtft/surface/yukawa.py) | mtft.surface.yukawa — exact Yukawa tensors on X0(143) as canonical-ring multiplication (YUK-01, v0.29.0). | `load_basis`, `al_eigenbasis`, `conv`, `rank_mod` (+2 more in source) |
+| [`mtft.surface.zero_mode`](../src/mtft/surface/zero_mode.py) | mtft.surface.zero_mode — the Higgs zero mode on X₀(143) with a height on its line (NUMERICAL; ZM-01, 2026-11-28). | `eigenforms`, `eval_forms`, `path_efolds`, `cusp_orders` (+8 more in source) |
 
 ## thetachar
 
