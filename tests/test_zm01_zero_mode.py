@@ -16,6 +16,24 @@ def ref():
     return ZM.reference()
 
 
+def test_reference_rebuilds_from_the_lab_files(ref):
+    import hashlib
+    import importlib.util
+    import json
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1]
+    lab = root / "studies" / "heights_2026nov" / "lab"
+    if not lab.is_dir():
+        pytest.skip("the studies tier is not beside the tests (an installed copy)")
+    spec = importlib.util.spec_from_file_location("build_zero_mode_reference", lab.parent / "build_zero_mode_reference.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    shipped = json.loads((Path(ZM.__file__).parent / "_data" / "zero_mode_reference.json").read_text(encoding="utf-8"))
+    assert mod.build(lab) == shipped
+    for name, sha in shipped["sources_sha1"].items():
+        assert hashlib.sha1((lab / name).read_bytes()).hexdigest() == sha
+
+
 def _fourth(ref, name, A):
     return next(r for r in ref["profiles"][name]["fourth_mesh"] if r["A"] == A)
 

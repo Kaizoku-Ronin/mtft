@@ -1,5 +1,5 @@
 {
- "note": "Route-B zero-mode tables frozen from the records FF-33 to FF-35; see mtft.surface.zero_mode.reference",
+ "note": "Zero-mode tables frozen from the records FF-33 to FF-35; see mtft.surface.zero_mode.reference",
  "meshes": {
   "third_mesh": {
    "h": 0.1,
