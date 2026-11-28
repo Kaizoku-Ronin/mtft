@@ -131,8 +131,8 @@ for the external proof, and nothing in them is MTFT's work. Corrections made aft
 ## The RH wave (2026-11-28): CC-74 and CC-75
 
 - **CC-74**, the RH upgrades of the project's register. On 21 November 2026 the Lean and Mathlib communities certified Alpöge's
-  Lean proof of RH (made with Claude), so the register's items A1 to A10 are applied as appended notes with an RH tag. The modules
-  are `riemann` (Th 1a: 𝒟 is bounded), `peel`, `critical_ensemble` (Li, Speiser, Th 1), `marked_gas`, `weil`,
+  Lean proof of RH (made with Claude), so the register's items A1 to A10 are applied as appended notes with an RH tag, except A6
+  and A8, which live in the manuscripts (`rh_status.manuscripts()`). The modules are `riemann` (Th 1a: 𝒟 is bounded), `peel`, `critical_ensemble` (Li, Speiser, Th 1), `marked_gas`, `weil`,
   `arithmetic_machine` (M(x) = O(x^{1/2+ε})) and `maass.scattering` (the ζ resonances decay at exactly ¼), with the legend's Th 1
   entry and `visibility`. Items that rest on GRH for Dirichlet L-functions carry a second tag: `lchannels`, and W2 in `weil`. Those
   are theorems of the same Lean development that the certification did not cover. GL(2) stays conditional (`gl2_peel`). The old
