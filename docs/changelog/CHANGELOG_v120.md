@@ -141,3 +141,18 @@ for the external proof, and nothing in them is MTFT's work. Corrections made aft
 - **CC-75**, two wordings the register flagged: `marked_gas`'s Speiser sentence ("vanishes … ⟺ RH" should read "is zero-free
   there ⟺ RH"), and `maass.trace`'s caveat on PARI's L(1, χ_D) (the certificate is `l1_dirichlet`). No value changes.
 - Ledger entry `docs/tools/RS01_RH_STATUS.md` (off the puzzle map); tests `test_cc74_rh_status.py`.
+
+## The release candidate (2026-11-28)
+
+- Version 1.2.0 in `pyproject.toml`, `mtft.__init__`, `CITATION.cff` and `tests/_release_pin.py`; the README's research line and
+  its "New in v1.2.0" list.
+- `studies/v120_build_2026nov/`: the registered gate runs of waves 15 and 16 with their numbers, and wave 18's raw transcription.
+- `tests/test_tr01_time_reversal.py`: the PARI check now skips when PARI's `elldata` database is not installed, instead of failing.
+- The test matrix on a clean snapshot of the branch:
+  - Python 3.13: 1,648 passed and 5 skipped. The one failure was that PARI check, fixed above.
+  - Python 3.9: 1,647 passed and 7 skipped.
+  - The 48 slow tests: 47 passed and 1 skipped.
+  - The built wheel installed into Python 3.12: everything passes, the five source-tree tests included once the source is present
+    to read.
+  - Python 3.10, 3.11 and 3.14: the new waves' tests pass.
+  - sdist and wheel: `twine check` passed.

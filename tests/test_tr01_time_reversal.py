@@ -153,6 +153,12 @@ def test_the_record():
 def test_pari_reproduces_the_frozen_curves():
     cypari2 = pytest.importorskip("cypari2")
     pari = cypari2.Pari(); pari.allocatemem(10 ** 9)
+    try:                                                         # ellinit("11a1") needs PARI's elldata package (v1.2.0 build)
+        pari('ellinit("11a1")')
+    except cypari2.PariError as e:
+        if "elldata" in str(e):
+            pytest.skip("PARI's elldata database is not installed")
+        raise
     for N in (65, 143, 145):
         c = T.STAR_QUOTIENT_CURVES[N]
         E = pari(f'ellinit("{c["curve"]}")')

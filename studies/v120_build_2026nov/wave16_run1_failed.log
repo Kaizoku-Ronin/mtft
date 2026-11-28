@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/claude/mp/v120/wave16/wave16_gates.py", line 36, in <module>
+    g3["(+,+) residue: h·E(1 + h) − h·(constant)"] = float((SE.eisenstein(z, 1 + h, (1, 1)) - SE.zero_energy(z, (1, 1))) * h)
+                                                     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'mpc'

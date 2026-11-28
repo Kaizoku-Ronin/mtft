@@ -1,0 +1,887 @@
+{
+ "_note": "Forecast tables transcribed from the project records claude/experiments/FF24..FF30_*_Plan.md (read 28 Nov 2026 in this chat). outcome: 1 hit, 0 miss. 'record_score' is the record's own tally line.",
+ "FF-24": {
+  "path": "claude/experiments/FF24_Graviton_Tower_Plan.md",
+  "registered": "2026-11-25 08:47:58 EST",
+  "forecasts": [
+   [
+    "F1",
+    0.9,
+    1
+   ],
+   [
+    "F2",
+    0.9,
+    1
+   ],
+   [
+    "F3",
+    0.85,
+    1
+   ],
+   [
+    "F4",
+    0.7,
+    1
+   ],
+   [
+    "F5",
+    0.8,
+    1
+   ],
+   [
+    "F6",
+    0.8,
+    1
+   ],
+   [
+    "F7",
+    0.8,
+    1
+   ],
+   [
+    "F8",
+    0.85,
+    1
+   ],
+   [
+    "F9",
+    0.6,
+    1
+   ],
+   [
+    "A1-F1",
+    0.85,
+    1
+   ],
+   [
+    "A1-F2",
+    0.65,
+    1
+   ],
+   [
+    "A1-F3",
+    0.6,
+    1
+   ],
+   [
+    "A1-F4",
+    0.8,
+    1
+   ]
+  ],
+  "record_score": "9 of 9, and 4 of 4 in A1",
+  "addendum": "A1 registered 2026-11-25 08:58:37 EST"
+ },
+ "FF-25": {
+  "path": "claude/experiments/FF25_Mirror_Price_Plan.md",
+  "registered": "2026-11-25 09:28:50 EST",
+  "forecasts": [
+   [
+    "F1",
+    0.95,
+    1
+   ],
+   [
+    "F2",
+    0.75,
+    1
+   ],
+   [
+    "F3",
+    0.55,
+    1
+   ],
+   [
+    "F4",
+    0.9,
+    1
+   ],
+   [
+    "F5",
+    0.75,
+    0
+   ],
+   [
+    "F6",
+    0.65,
+    1
+   ],
+   [
+    "F7",
+    0.5,
+    0
+   ],
+   [
+    "F8",
+    0.8,
+    1
+   ],
+   [
+    "F9",
+    0.85,
+    1
+   ],
+   [
+    "F10",
+    0.9,
+    0
+   ],
+   [
+    "F11",
+    0.7,
+    1
+   ]
+  ],
+  "record_score": "8 of 11",
+  "notes": {
+   "F10": "missed as registered (aliasing in a 128-point sum); fixed post-run"
+  }
+ },
+ "FF-26": {
+  "path": "claude/experiments/FF26_Fricke_Flip_Plan.md",
+  "registered": "2026-11-25 10:52:10 EST",
+  "forecasts": [
+   [
+    "F1",
+    0.95,
+    1
+   ],
+   [
+    "F2",
+    0.85,
+    1
+   ],
+   [
+    "F3",
+    0.9,
+    1
+   ],
+   [
+    "F4",
+    0.6,
+    1
+   ],
+   [
+    "F5",
+    0.8,
+    1
+   ],
+   [
+    "F6",
+    0.75,
+    1
+   ],
+   [
+    "F7",
+    0.8,
+    0
+   ],
+   [
+    "F8",
+    0.6,
+    1
+   ],
+   [
+    "F9",
+    0.55,
+    1
+   ],
+   [
+    "F10",
+    0.5,
+    1
+   ],
+   [
+    "F11",
+    0.9,
+    1
+   ],
+   [
+    "F12",
+    0.85,
+    1
+   ]
+  ],
+  "record_score": "11 of 12",
+  "notes": {
+   "F7": "missed as run (sign of eight lower-left entries); agrees post-run",
+   "F6": "the record says F6 was a check, not a forecast"
+  }
+ },
+ "FF-27": {
+  "path": "claude/experiments/FF27_R_Rotation_Plan.md",
+  "registered": "2026-11-25 11:48:57 EST",
+  "forecasts": [
+   [
+    "F1",
+    0.9,
+    1
+   ],
+   [
+    "F2",
+    0.9,
+    1
+   ],
+   [
+    "F3",
+    0.8,
+    1
+   ],
+   [
+    "F4",
+    0.85,
+    1
+   ],
+   [
+    "F5",
+    0.9,
+    1
+   ],
+   [
+    "F6",
+    0.6,
+    0
+   ],
+   [
+    "F7",
+    0.85,
+    1
+   ],
+   [
+    "F8",
+    0.85,
+    1
+   ]
+  ],
+  "record_score": "7 of 8"
+ },
+ "FF-28": {
+  "path": "claude/experiments/FF28_Heights_Plan.md",
+  "registered": "2026-11-25 14:03:45 EST",
+  "forecasts": [
+   [
+    "F1",
+    0.97,
+    1
+   ],
+   [
+    "F2",
+    0.9,
+    1
+   ],
+   [
+    "F3",
+    0.6,
+    1
+   ],
+   [
+    "F4",
+    0.75,
+    1
+   ],
+   [
+    "F5",
+    0.7,
+    1
+   ],
+   [
+    "F6",
+    0.8,
+    1
+   ],
+   [
+    "F7",
+    0.7,
+    1
+   ],
+   [
+    "F8",
+    0.7,
+    1
+   ],
+   [
+    "F9",
+    0.65,
+    1
+   ],
+   [
+    "F10",
+    0.7,
+    1
+   ]
+  ],
+  "record_score": "10 of 10",
+  "record_brier": 0.08
+ },
+ "FF-29": {
+  "path": "claude/experiments/FF29_Tails_Plan.md",
+  "registered": "2026-11-25 18:48:30 EST",
+  "forecasts": [
+   [
+    "F1",
+    0.9,
+    1
+   ],
+   [
+    "F2",
+    0.8,
+    1
+   ],
+   [
+    "F3",
+    0.85,
+    1
+   ],
+   [
+    "F4",
+    0.7,
+    1
+   ],
+   [
+    "F5",
+    0.97,
+    1
+   ],
+   [
+    "F6",
+    0.9,
+    1
+   ],
+   [
+    "F7",
+    0.85,
+    1
+   ],
+   [
+    "F8",
+    0.5,
+    1
+   ],
+   [
+    "F9",
+    0.8,
+    1
+   ],
+   [
+    "F10",
+    0.85,
+    1
+   ]
+  ],
+  "record_score": "10 of 10",
+  "record_brier": 0.05,
+  "notes": {
+   "_": "FF-30's appended correction keeps the tally at 10 of 10"
+  }
+ },
+ "FF-30": {
+  "path": "claude/experiments/FF30_Top_Lever_Plan.md",
+  "registered": "2026-11-25 19:22:05 EST",
+  "forecasts": [
+   [
+    "F1",
+    0.85,
+    1
+   ],
+   [
+    "F2",
+    0.7,
+    1
+   ],
+   [
+    "F3",
+    0.8,
+    1
+   ],
+   [
+    "F4",
+    0.65,
+    1
+   ],
+   [
+    "F5",
+    0.7,
+    1
+   ],
+   [
+    "F6",
+    0.75,
+    0
+   ],
+   [
+    "F7",
+    0.6,
+    1
+   ],
+   [
+    "F8",
+    0.85,
+    1
+   ],
+   [
+    "F9",
+    0.9,
+    1
+   ],
+   [
+    "F10",
+    0.8,
+    1
+   ]
+  ],
+  "record_score": "9 of 10",
+  "record_brier": 0.12
+ },
+ "FF-31": {
+  "path": "claude/experiments/FF31_Higgs_Split_Plan.md",
+  "registered": "2026-11-26 15:46:04 EST",
+  "forecasts": [
+   [
+    "F1",
+    0.8,
+    1
+   ],
+   [
+    "F2",
+    0.7,
+    1
+   ],
+   [
+    "F3",
+    0.5,
+    1
+   ],
+   [
+    "F4",
+    0.6,
+    1
+   ],
+   [
+    "F5",
+    0.6,
+    0
+   ],
+   [
+    "F6",
+    0.75,
+    1
+   ],
+   [
+    "F7",
+    0.6,
+    0
+   ],
+   [
+    "F8",
+    0.85,
+    0
+   ],
+   [
+    "F9",
+    0.65,
+    1
+   ],
+   [
+    "F10",
+    0.7,
+    0
+   ]
+  ],
+  "record_score": "6 of 10",
+  "record_brier": 0.27,
+  "notes": {
+   "F8": "no, as run: a search failure at one point; 200 starts after the run agree"
+  }
+ },
+ "FF-34": {
+  "path": "claude/experiments/FF34_Pair_Mass_Plan.md",
+  "registered": null,
+  "forecasts": [
+   [
+    "F1",
+    0.45,
+    0
+   ],
+   [
+    "F2",
+    0.25,
+    0
+   ],
+   [
+    "F3",
+    0.5,
+    1
+   ],
+   [
+    "F4",
+    0.6,
+    1
+   ],
+   [
+    "F5",
+    0.4,
+    1
+   ],
+   [
+    "F6",
+    0.3,
+    1
+   ],
+   [
+    "F7",
+    0.15,
+    0
+   ],
+   [
+    "F8",
+    0.55,
+    0
+   ],
+   [
+    "F9",
+    0.6,
+    1
+   ],
+   [
+    "F10",
+    0.5,
+    0
+   ]
+  ],
+  "record_score": "table with outcomes (5 yes)",
+  "record_brier": 0.226
+ },
+ "FF-35": {
+  "path": "claude/experiments/FF35_Third_Height_Plan.md",
+  "registered": "2026-11-27 21:54:22 EST",
+  "results_appended": "2026-11-27 23:22:33 EST",
+  "forecasts": [
+   [
+    "F1",
+    0.55,
+    0
+   ],
+   [
+    "F2",
+    0.6,
+    1
+   ],
+   [
+    "F3",
+    0.3,
+    0
+   ],
+   [
+    "F4",
+    0.55,
+    1
+   ],
+   [
+    "F5",
+    0.5,
+    1
+   ],
+   [
+    "F6",
+    0.55,
+    1
+   ],
+   [
+    "F7",
+    0.4,
+    1
+   ],
+   [
+    "F8",
+    0.4,
+    1
+   ],
+   [
+    "F9",
+    0.7,
+    1
+   ],
+   [
+    "F10",
+    0.7,
+    0
+   ]
+  ],
+  "record_score": "table with outcomes (7 yes)",
+  "record_brier": 0.251,
+  "notes": {
+   "F5": "yes (0.530), though T3 then fails S1 there"
+  }
+ },
+ "FF-33": {
+  "path": "claude/experiments/FF33_Full_Fit_Plan.md",
+  "registered": "2026-11-27 00:50:57 EST",
+  "results_appended": "2026-11-27 05:20:06 EST",
+  "forecasts": [
+   [
+    "F1",
+    0.95,
+    1
+   ],
+   [
+    "F2",
+    0.75,
+    1
+   ],
+   [
+    "F3",
+    0.5,
+    1
+   ],
+   [
+    "F4",
+    0.6,
+    1
+   ],
+   [
+    "F5",
+    0.3,
+    1
+   ],
+   [
+    "F6",
+    0.45,
+    1
+   ],
+   [
+    "F7",
+    0.6,
+    0
+   ],
+   [
+    "F8",
+    0.75,
+    1
+   ],
+   [
+    "F9",
+    0.7,
+    0
+   ],
+   [
+    "F10",
+    0.5,
+    1
+   ]
+  ],
+  "record_score": "table with outcomes (8 yes)",
+  "record_brier": 0.243
+ },
+ "FF-32": {
+  "path": "claude/experiments/FF32_Higgs_Zero_Mode_Plan.md",
+  "registered": "2026-11-26 19:59:56 EST",
+  "results_appended": "2026-11-26 23:09:44 EST",
+  "forecasts": [
+   [
+    "F1",
+    0.8,
+    0
+   ],
+   [
+    "F2",
+    0.85,
+    1
+   ],
+   [
+    "F3",
+    0.7,
+    0
+   ],
+   [
+    "F4",
+    0.45,
+    1
+   ],
+   [
+    "F5",
+    0.6,
+    0
+   ],
+   [
+    "F6",
+    0.75,
+    0
+   ],
+   [
+    "F7",
+    0.6,
+    1
+   ],
+   [
+    "F8",
+    0.6,
+    1
+   ],
+   [
+    "F9",
+    0.9,
+    0
+   ],
+   [
+    "F10",
+    0.7,
+    0
+   ]
+  ],
+  "record_score": "4 of 10",
+  "record_brier": 0.4,
+  "notes": {
+   "F7, F8": "outcomes inferred: the record says 4 of 10 and names F1, F3, F5, F6, F9, F10 as misses"
+  }
+ },
+ "FF-21": {
+  "path": "claude/experiments/FF21_Marx_Plan.md",
+  "registered": "2026-11-23 19:13:28 EST",
+  "results_appended": "2026-11-23 19:31:47 EST",
+  "forecasts": [
+   [
+    "F1",
+    0.9,
+    1
+   ],
+   [
+    "F2",
+    0.8,
+    1
+   ],
+   [
+    "F3",
+    0.8,
+    0
+   ],
+   [
+    "F4",
+    0.75,
+    1
+   ],
+   [
+    "F5",
+    0.65,
+    1
+   ],
+   [
+    "F6",
+    0.8,
+    1
+   ],
+   [
+    "F7",
+    0.55,
+    0
+   ],
+   [
+    "F8",
+    0.7,
+    1
+   ],
+   [
+    "F9",
+    0.3,
+    0
+   ],
+   [
+    "F10",
+    0.85,
+    1
+   ]
+  ],
+  "record_score": "Seven of ten forecasts hit, F3 and F7 missed, and F9, forecast at 0.3, did not happen",
+  "record_brier": 0.14
+ },
+ "FF-22": {
+  "path": "claude/experiments/FF22_Pairs_Plan.md",
+  "registered": "2026-11-23 20:36:47 EST",
+  "results_appended": "2026-11-23 20:44:39 EST",
+  "forecasts": [
+   [
+    "F1",
+    0.97,
+    1
+   ],
+   [
+    "F2",
+    0.85,
+    1
+   ],
+   [
+    "F3",
+    0.8,
+    1
+   ],
+   [
+    "F4",
+    0.9,
+    1
+   ],
+   [
+    "F5",
+    0.7,
+    1
+   ],
+   [
+    "F6",
+    0.5,
+    0
+   ],
+   [
+    "F7",
+    0.5,
+    0
+   ],
+   [
+    "F8",
+    0.5,
+    0
+   ]
+  ],
+  "record_score": "Five of eight forecasts hit; F6, F7 and F8 missed",
+  "record_brier": 0.11
+ },
+ "FF-23": {
+  "path": "claude/experiments/FF23_Seat_Plan.md",
+  "registered": "2026-11-23 21:02:53 EST",
+  "results_appended": "2026-11-23 21:08:54 EST",
+  "forecasts": [
+   [
+    "F1",
+    0.9,
+    1
+   ],
+   [
+    "F2",
+    0.85,
+    1
+   ],
+   [
+    "F3",
+    0.95,
+    1
+   ],
+   [
+    "F4",
+    0.95,
+    1
+   ],
+   [
+    "F5",
+    0.95,
+    1
+   ],
+   [
+    "F6",
+    0.9,
+    0
+   ]
+  ],
+  "record_score": "5 of 6",
+  "notes": {
+   "F6": "missed as registered: the signs are -1 but to 8e-5, not 1e-15"
+  }
+ }
+}
