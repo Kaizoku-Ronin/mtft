@@ -91,3 +91,15 @@ Everything after v1.0.0 shipped in v1.1.0 ([release notes](CHANGELOG_v110.md)). 
   lifts. `twist_energy` gains `gradient_kernels`; its landscape's timing note now says 10 to 15 s. From records FF-21, FF-22, FF-25
   and FF-26. FF-25's table of first vacua leaves out two orbits below its ninth row; the tool lists them.
 - Ledger entry `docs/tools/TS01_TWIST_SYMMETRIES.md` (off the puzzle map); tests `test_ts01_symmetries.py` (three of them slow).
+
+## Wave 16 (2026-11-28): the seats
+
+- `mtft.seats` (SE-01): the four Atkin–Lehner seats of X₀(143). Each seat's Eisenstein series comes by two routes, from the level-1
+  series through ∏(B_p + ε_p)/(p^s + ε_p) and from the package's cusp series on the seat vector. The module also gives its
+  scattering function, its zero-energy member by Kronecker's limit formula, its delay at the edge, its resonances, and FF-24's
+  coupling of the continuum at a point, with the Epstein identity at the Fricke point. It finds the fixed points of W_Q with an
+  exact orbit key, and Ogg's count is the second route. It gives the 13 weight-2 eigenforms' values and Taylor jets at a point, and
+  frozen Maass forms at a point with mean square 1. It gives the Gram matrix from the frozen periods, with three closed-form gates
+  from the Weierstrass models of 143a1 and 11a1, and the Bergman kernel, its seat shares, its direction and correlations. From
+  records FF-24 and FF-28.
+- Ledger entry `docs/tools/SE01_SEATS.md` (off the puzzle map); tests `test_se01_seats.py` (one of them slow).
