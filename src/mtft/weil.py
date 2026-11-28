@@ -37,6 +37,13 @@ Conventions (source paper Sec. 1.8, 2.1): fhat(tau) = int f(u) e^{i tau u} du;
 window I = [T, 2T]; l = log(T/2pi); L = lam*l; X = e^L; h = 2pi/L;
 d = floor(T/h); tau_k = T + k h. Hard deps: numpy, mpmath. scipy optional
 (complex digamma fast path).
+
+RH status, CC-74 (appended 2026-11-28): RH is now a theorem [Thm, Ext: RH, Alpöge 2026 with Claude; Lean; statement
+and proof certified 21 Nov 2026 by the Lean and Mathlib communities]. Weil positivity therefore holds on every window,
+not only on the one this module certifies; the finite identities of W1 are unchanged. W2's target, the share of zeros
+on the line for the characters mod 11, 13 and 143, is superseded, because all of those zeros lie on the line [Thm,
+Ext: GRH for Dirichlet L-functions, Lean theorems of the same development; not covered by the 21 Nov 2026
+certification].
 """
 from __future__ import annotations
 import numpy as np

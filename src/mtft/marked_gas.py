@@ -29,6 +29,13 @@ Every quantity carries its exactness class (EXACT / CERTIFIED(bound) /
 DIAGNOSTIC / PHENO) per the Legend.  float64 + mpmath dual tier.
 
 Roger Tano — MTFT Research Program — July 2026
+
+RH status, CC-74 (appended 2026-11-28): RH is now a theorem [Thm, Ext: RH, Alpöge 2026 with Claude; Lean; statement
+and proof certified 21 Nov 2026 by the Lean and Mathlib communities], so Z₂(β) has no zeros in −1 < Re β < −½ (Speiser
+at s = β + 1).
+
+CC-75 (appended 2026-11-28): the Speiser sentence above should read "Z₂(β) is zero-free in −1 < Re β < −½ ⟺ RH". As
+written ("vanishes … ⟺ RH") it says the opposite.
 """
 from __future__ import annotations
 

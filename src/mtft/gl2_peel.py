@@ -20,6 +20,10 @@ CERTIFIED (studies/peel_2026aug/gl2_*.py):
   L'(1) = 0.9456964112  -> analytic rank EXACTLY 1  (third independent route,
   after the period computation and the sign of the functional equation)
   RANK READ off the peel: 1.000000 +- 7e-7 at five depths.
+
+RH status, CC-74 (appended 2026-11-28): the external proof covers ζ and Dirichlet L-functions, not GL(2). The ladder's
+reading of 143a1's zeros as 1 + iγ still assumes GRH for L(143a1, s), which is open (mtft.rh_status, C1). The
+certified rank readout and L′(1) stand as they are.
 """
 from __future__ import annotations
 import mpmath as mp

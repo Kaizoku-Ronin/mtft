@@ -27,6 +27,16 @@ The legacy functions below are retained for compatibility; read
 rh_diagnostic()'s docstring before using it.
 
 Reference: Papers 5, 18, 23; Bridge Paper 14; July 2026 RH draft.
+
+RH STATUS — CC-74 (appended 2026-11-28; the text above is unchanged)
+--------------------------------------------------------------------
+RH is now a theorem [Thm, Ext: RH, Alpöge 2026 with Claude; Lean; statement and proof certified 21 Nov 2026 by the
+Lean and Mathlib communities]. Th 1's equivalence therefore gives Th 1a: 𝒟(y) is bounded as y → 0⁺, unconditionally,
+and corrected_rh_diagnostic() measures a bounded function. The Th 1 draft's Cor 1 (de Bruijn–Newman) becomes Λ = 0
+with Rodgers–Tao's Λ ≥ 0, and Speiser's criterion in the comments below holds: ζ′ ≠ 0 in 0 < Re s < ½.
+
+Still open: simplicity of the zeros and the linear independence of their ordinates, which decide whether limsup |𝒟| is
+the sum of its tones (mtft.rh_status, C4). The proof is not MTFT's work.
 """
 
 from __future__ import annotations

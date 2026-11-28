@@ -24,6 +24,10 @@ form and works at any height.
 Recorded values (project note ``claude/rh_path/RH_Path_Assessment_20261120.md``, pre-registered, six forecasts of six):
 a zero at height 30 with δ = 0.1 needs y below 10⁻¹⁰⁰ to show in 𝒟; one at the verified height 3 × 10¹² (Platt and
 Trudgian 2021) with δ = 0.49 needs log₁₀(1/y) above 4.18 × 10¹², and turns λ_n negative only from n ≈ 1.19 × 10²⁷.
+
+RH status, CC-74 (appended 2026-11-28): RH is now a theorem [Thm, Ext: RH, Alpöge 2026 with Claude; Lean; statement
+and proof certified 21 Nov 2026 by the Lean and Mathlib communities], so there is no zero off the line. The functions
+here still measure how far each diagnostic reaches: what a finite computation can see, and no longer a search.
 """
 from __future__ import annotations
 

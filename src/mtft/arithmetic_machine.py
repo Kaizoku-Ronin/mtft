@@ -45,6 +45,11 @@ MTFT Constants:
     Galois orbits: [1, 4, 6]
 
 Roger Tano — MTFT Research Program — April 2026
+
+RH status, CC-74 (appended 2026-11-28): RH is now a theorem [Thm, Ext: RH, Alpöge 2026 with Claude; Lean; statement
+and proof certified 21 Nov 2026 by the Lean and Mathlib communities]. The Möbius-inversion entry's "open for ℕ
+(Riemann Hypothesis)" therefore gains the bound it was waiting for: M(x) = O(x^{1/2+ε}). The entry's old words stay,
+with the new status appended.
 """
 
 from __future__ import annotations
@@ -718,7 +723,8 @@ PRIMITIVE_CLASSIFICATIONS = {
         "μ = 1^{-1}: the Möbius function undoes ASSEMBLE. For finite n, "
         "this is polynomial. For the full Dirichlet ring, it requires "
         "knowing the zeta zeros — which is the Riemann Hypothesis.",
-        "P for finite n; open for ℕ (Riemann Hypothesis)"
+        "P for finite n; open for ℕ (Riemann Hypothesis). CC-74 (2026-11-28): RH is now a theorem "
+        "[Ext: Alpöge 2026 with Claude, Lean, certified 21 Nov 2026], so M(x) = O(x^{1/2+ε}) holds"
     ),
     "monster_hash": PrimitiveClassification(
         "MonsterHash sponge construction", PrimitiveLevel.INVERSIVE,

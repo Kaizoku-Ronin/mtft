@@ -39,6 +39,12 @@ counts for more.
 Class numbers.  The weights use L(1, χ_D), which PARI supplied (conditionally on GRH in general).
 ``l1_dirichlet`` is a second route with no such condition, Dirichlet's finite sum, and
 ``weight`` rebuilds a weight from it; the gates compare a sample.
+
+CC-75 (appended 2026-11-28; the text above is unchanged): "conditionally on GRH in general" understates the caveat.
+PARI's class-group defaults use a heuristic Bach constant and are not guaranteed even under GRH. The external GRH
+[Thm, Ext: GRH for Dirichlet L-functions, Lean theorems of the same development; not covered by the 21 Nov 2026
+certification] is a statement about Dirichlet L-functions, not about PARI's defaults. The certificate is l1_dirichlet,
+Dirichlet's finite sum, which needs no hypothesis (or PARI's bnfcertify). CC-74 status: C3 in mtft.rh_status.
 """
 from __future__ import annotations
 

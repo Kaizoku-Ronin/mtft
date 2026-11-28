@@ -178,7 +178,8 @@ _reg(LegendEntry("y_c", "5c", "constant", ("V",), "Pr", "CERTIFIED",
 _reg(LegendEntry("corrected_rh_diagnostic", "5d", "diagnostic",
                  ("I", "III", "IV", "V"), "Pr", "DIAGNOSTIC",
                  "Th 1: RH <=> limsup |(kappa^L - kappa_Main)(2pi y)^{-3/2}| "
-                 "< inf. Supersedes the false kappa>=0 propositions.",
+                 "< inf. Supersedes the false kappa>=0 propositions. "
+                 "CC-74 (2026-11-28): RH is now a theorem (mtft.rh_status), so D is bounded.",
                  example="mtft.corrected_rh_diagnostic(...)",
                  upstream=("tano_weight_lattice",),
                  ref="L1/L2 draft Th 1; conspiracy/crossover scans"))

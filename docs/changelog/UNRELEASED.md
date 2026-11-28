@@ -124,3 +124,17 @@ Everything after v1.0.0 shipped in v1.1.0 ([release notes](CHANGELOG_v110.md)). 
   decomposition and the running score. On the whole: Brier 0.166 against 0.173 for the base rate and 0.25 for a coin, and
   underconfident by 0.07.
 - Ledger entry `docs/tools/FC01_FORECASTS.md` (off the puzzle map); tests `test_fc01_forecasts.py`.
+
+## The RH wave (2026-11-28): CC-74 and CC-75
+
+- **CC-74**, the RH upgrades of the project's register. On 21 November 2026 the Lean and Mathlib communities certified Alpöge's
+  Lean proof of RH (made with Claude), so the register's items A1 to A10 are applied as appended notes with an RH tag. The modules
+  are `riemann` (Th 1a: 𝒟 is bounded), `peel`, `critical_ensemble` (Li, Speiser, Th 1), `marked_gas`, `weil`,
+  `arithmetic_machine` (M(x) = O(x^{1/2+ε})) and `maass.scattering` (the ζ resonances decay at exactly ¼), with the legend's Th 1
+  entry and `visibility`. Items that rest on GRH for Dirichlet L-functions carry a second tag: `lchannels`, and W2 in `weil`. Those
+  are theorems of the same Lean development that the certification did not cover. GL(2) stays conditional (`gl2_peel`). The old
+  text stays everywhere. New module `mtft.rh_status` holds the external facts, both tags, the register (A1–A10, C1–C4), the items
+  for the manuscripts, and `check_package`. None of it is MTFT's work.
+- **CC-75**, two wordings the register flagged: `marked_gas`'s Speiser sentence ("vanishes … ⟺ RH" should read "is zero-free
+  there ⟺ RH"), and `maass.trace`'s caveat on PARI's L(1, χ_D) (the certificate is `l1_dirichlet`). No value changes.
+- Ledger entry `docs/tools/RS01_RH_STATUS.md` (off the puzzle map); tests `test_cc74_rh_status.py`.

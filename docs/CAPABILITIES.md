@@ -79,6 +79,7 @@ reviews to detect modules missing from this index.
 | [`mtft.peel`](../src/mtft/peel.py) | mtft.peel — Mellin peel engine for the bulk and skeleton stiffness. | `w_sieve`, `lambda_sieve`, `F_bulk`, `mu_bulk_direct` (+5 more in source) |
 | [`mtft.quadratic_forms`](../src/mtft/quadratic_forms.py) | mtft.quadratic_forms — the Gauss-Legendre three-squares layer (v0.19.0). | `v2`, `forbidden`, `forbidden_projector`, `r3_array` (+3 more in source) |
 | [`mtft.quantum`](../src/mtft/quantum.py) | MTFT Quantum Computing Primitives | `gell_mann_matrices`, `HolonomyGate`, `holonomy_gate_set`, `TopologicalQudit` (+6 more in source) |
+| [`mtft.rh_status`](../src/mtft/rh_status.py) | mtft.rh_status — what the external proof of the Riemann hypothesis changes in the package's statements (CC-74, 2026-11-28). | `upgrades`, `conditional`, `manuscripts`, `corrections` (+1 more in source) |
 | [`mtft.riemann`](../src/mtft/riemann.py) | MTFT × Riemann: Explicit Formula and ζ-Zero Connection | `gamma_suppression`, `gamma_suppression_table`, `zero_contribution`, `zero_sum` (+24 more in source) |
 | [`mtft.seats`](../src/mtft/seats.py) | mtft.seats — the four seats of X₀(143): their Eisenstein series, the fixed points of an involution, the values and jets of | `seat_name`, `nu`, `scattering`, `seat_vector` (+32 more in source) |
 | [`mtft.tano_metric`](../src/mtft/tano_metric.py) | MTFT Materials Science Layer: The Tano Metric | `Element`, `get_element`, `tano_contrast`, `geometry_index` (+5 more in source) |

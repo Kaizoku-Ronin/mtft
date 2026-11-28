@@ -29,6 +29,11 @@ Session-recorded zeros (regenerate with scan_channel_zeros; tol ~1e-6):
                        4.93859, 6.72931, 9.41418, 10.4577
 Veil |Gamma(3/2+it1)|: zeta 8.07e-9 | chi5 4.87e-4 | chi6 5.90e-2 |
 sextic 2.95e-2 | cubic 1.64e-1  (x2.03e7 vs zeta).
+
+RH status, CC-74 (appended 2026-11-28): GRH for Dirichlet L-functions is a theorem of the same Lean development [Thm,
+Ext: GRH for Dirichlet L-functions, Lean theorems of the same development; not covered by the 21 Nov 2026
+certification]. So every even channel's residual·X^{3/2} is bounded as y → 0, for every modulus, and every zero
+recorded below lies on the line. The tag records that the certification of 21 Nov 2026 did not cover these theorems.
 """
 from __future__ import annotations
 import mpmath as mp

@@ -18,6 +18,12 @@ continuum, s = ½.
 
 All of this is established mathematics, reproduced.  Arithmetic is mpmath's, at the working
 precision the caller sets (``mp.mp.dps``).
+
+RH status, CC-74 (appended 2026-11-28): RH is now a theorem [Thm, Ext: RH, Alpöge 2026 with Claude; Lean; statement
+and proof certified 21 Nov 2026 by the Lean and Mathlib communities]. So every resonance of the Eisenstein continuum
+at s = ρ/2 lies on Re s = ¼ and decays at rate exactly ¼, in each of the four seats (mtft.seats). The prime combs of
+11 and 13 sit on Re s = 0 (rate ½) and do not depend on RH. Simplicity of the zeros is open, so the resonances'
+multiplicities are not known (mtft.rh_status, C4).
 """
 from __future__ import annotations
 

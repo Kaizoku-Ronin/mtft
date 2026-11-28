@@ -24,6 +24,10 @@ CERTIFIED skeleton expansion (studies/peel_2026aug/skeleton_zeros.py):
     Constant term = -zeta'(-1)/zeta(-1) = 1 - 12 ln(Glaisher A).
     Residual * X^{3/2} bounded as y -> 0  <=>  RH (abscissa dichotomy;
     mirrors Addendum M L1/L2).
+
+RH status, CC-74 (appended 2026-11-28): RH is now a theorem [Thm, Ext: RH, Alpöge 2026 with Claude; Lean; statement
+and proof certified 21 Nov 2026 by the Lean and Mathlib communities]. So the skeleton's residual·X^{3/2} is bounded as
+y → 0, unconditionally. The bulk expansion has no zero sum and is unchanged (the register's B2).
 """
 from __future__ import annotations
 import mpmath as mp

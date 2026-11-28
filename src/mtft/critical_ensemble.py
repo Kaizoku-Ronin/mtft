@@ -57,6 +57,11 @@ level-independent (the critical ensemble sees only zeta/xi) but ships
 as the third ensemble of the X0(143) program.
 
 Roger Tano — MTFT Research Program — July 2026
+
+RH status, CC-74 (appended 2026-11-28): RH is now a theorem [Thm, Ext: RH, Alpöge 2026 with Claude; Lean; statement
+and proof certified 21 Nov 2026 by the Lean and Mathlib communities]. All three criteria above therefore hold: 𝒟 is
+bounded (Th 1), ζ′ ≠ 0 in 0 < Re s < ½ (Speiser), and λ_n ≥ 0 for every n (Li). A finite batch of λ_n remains a check
+and not a proof: positivity for all n is the theorem's.
 """
 
 from __future__ import annotations
