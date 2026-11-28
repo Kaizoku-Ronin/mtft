@@ -63,3 +63,11 @@ Everything after v1.0.0 shipped in v1.1.0 ([release notes](CHANGELOG_v110.md)). 
   4.18 × 10¹², and n ≈ 1.19 × 10²⁷. Statements about what the diagnostics can see, not about the hypothesis. From the RH path
   assessment of 20 November.
 - Ledger entry `docs/tools/VS01_VISIBILITY.md` (off the puzzle map); tests `test_vs01_visibility.py`.
+
+## Wave 13 (2026-11-28): heights and the pair map
+
+- `mtft.matter.heights` (HT-01): the five stacks and eight lines; the pair map of a line with a height difference, on two routes,
+  with its rank (e − k)(e − k − 1)/2; the four sum rules among the eight pair masses, which are the four Yukawa triangles; the lift
+  form of a vacuum's pairs and its four directions (72, 42, 24, 12 in the jet vacuum; T′ alone lifts all 108 pairs); the parity rule
+  at a Fricke point. From record FF-28.
+- Ledger entry `docs/tools/HT01_HEIGHTS.md` (off the puzzle map); tests `test_ht01_heights.py`.
