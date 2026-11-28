@@ -102,11 +102,12 @@ def test_al_matrices_are_in_sl2_and_move_delta_as_claimed():
     for N, Q in ((143, 11), (143, 13), (143, 143), (105, 3), (105, 35), (30, 6)):
         (A, B), (C, D) = MU.wq_matrix(N, Q)
         assert A * D - B * C == Q and A % Q == 0 and D % Q == 0 and C % N == 0 and C > 0
-        tau = mp.mpc("0.123", "0.456")
-        for d, ((a, b), (c, e)) in MU.al_matrices(N, Q).items():
-            assert a * e - b * c == 1
-            z = MU.star(Q, d) * tau
-            assert abs(d * (A * tau + B) / (C * tau + D) - (a * z + b) / (c * z + e)) < 1e-12
+        with mp.workdps(30):
+            tau = mp.mpc("0.123", "0.456")
+            for d, ((a, b), (c, e)) in MU.al_matrices(N, Q).items():
+                assert a * e - b * c == 1
+                z = MU.star(Q, d) * tau
+                assert abs(d * (A * tau + B) / (C * tau + D) - (a * z + b) / (c * z + e)) < 1e-25
     with pytest.raises(ValueError):
         MU.wq_matrix(12, 2)                                         # 2 does not exactly divide 12
 
@@ -163,8 +164,10 @@ def test_exact_and_numerical_constants_agree_on_random_units_and_forms():
         MU.EtaQuotient(143, {1: 1}).atkin_lehner(11)                # weight ½
     with pytest.raises(ValueError):
         MU.al_constant_numeric(MU.EtaQuotient(143, {1: 1}), 11)
+    import mpmath as mp
     odd = MU.ALConstant(Fr(2), Fr(1, 3))
-    assert odd.as_fraction() is None and abs(abs(odd.as_complex()) ** 2 - 2) < 1e-25
+    with mp.workdps(30):
+        assert odd.as_fraction() is None and abs(abs(odd.as_complex()) ** 2 - 2) < 1e-25
 
 
 # ── the oldform of FF-33 ────────────────────────────────────────────────────────────────────────────────────────────
@@ -203,8 +206,9 @@ def test_algebra_expansions_and_error_paths():
     e0, a = MU.EtaQuotient(1, {1: -1}).q_expansion(8)               # 1/η: the partition numbers
     assert e0 == Fr(-1, 24) and a == [1, 1, 2, 3, 5, 7, 11, 15]
     import mpmath as mp
-    tau = mp.mpc("0.2", "0.7")
-    assert abs(mp.log(abs(v.value(tau))) - v.log_abs(tau)) < 1e-25  # the two evaluations agree where both converge
+    with mp.workdps(30):                                            # pinned: the package leaves mpmath's precision global
+        tau = mp.mpc("0.2", "0.7")
+        assert abs(mp.log(abs(v.value(tau))) - v.log_abs(tau)) < 1e-25   # the two evaluations agree where both converge
     assert MU.divisors(12) == [1, 2, 3, 4, 6, 12] and MU.hall_divisors(12) == [1, 3, 4, 12]
     assert MU.prime_factors(360) == {2: 3, 3: 2, 5: 1} and MU.is_squarefree(143) and not MU.is_squarefree(12)
     assert MU.EtaQuotient(4, {1: 8, 4: -8}).is_unit()
