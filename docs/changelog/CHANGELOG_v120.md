@@ -154,5 +154,6 @@ for the external proof, and nothing in them is MTFT's work. Corrections made aft
   - The 48 slow tests: 47 passed and 1 skipped.
   - The built wheel installed into Python 3.12: everything passes, the five source-tree tests included once the source is present
     to read.
-  - Python 3.10, 3.11 and 3.14: the new waves' tests pass.
+  - Python 3.10, 3.11 and 3.14: the tests of TE-01, MU-01, VS-01, HT-01, TS-01, SE-01, FO-01, FC-01, CC-74 and the release pin
+    pass, 80 each. CC-73's and ZM-01's tests were not run on these versions.
   - sdist and wheel: `twine check` passed.
