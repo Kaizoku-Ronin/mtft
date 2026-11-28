@@ -38,6 +38,29 @@ MTFT Dictionary:
     Fatou trap  →  Confinement
 
 Roger Tano — MTFT Research Program — March 2026
+
+CC-73 (2026-11-28), a correction to the hierarchy above; the lines above
+are left as they were written.  The two restrictions are of different
+kinds (see §9b).
+
+  * "BB_Hecke — … (computability: open)".  The Hecke sign rule fixes
+    write symbols only, so every machine embeds in a Hecke-compatible
+    one by relabeling its states (hecke_relabel): BB_Hecke(m(n)) is at
+    least S(n) + 2 in steps and Σ(n) in ones, with m(n) =
+    relabel_states_needed(n).  On the unbounded tape BB_Hecke is
+    therefore as uncomputable as BB.  Proved for n up to 20, where the
+    200-trace table suffices; a conjecture beyond it, since it needs
+    every write type to keep recurring among the traces.
+  * BB_g is computable because the window makes halting decidable, and
+    in the window leaving by an edge counts as halting.  bb_genus(3)'s
+    Hecke champion (9 ones in 27 steps) never halts on an unbounded
+    tape: translated_cycle certifies a cycle of period 3 that moves one
+    cell right and writes one 1 each time.  So 9 is a windowed value,
+    not a busy beaver number: it exceeds Σ(3) = 6.
+  * Every value this module computes (bb_genus, compare_bb) is
+    windowed.  BB_Hecke on the unbounded tape is computed nowhere, and
+    the chain BB_Fatou ≤ BB_g ≤ BB_Hecke ≤ BB compares quantities of
+    the two kinds.
 """
 
 from __future__ import annotations
@@ -1541,6 +1564,313 @@ def compare_bb(n_states: int, *, max_steps: int = 10_000,
         constraint_reduction=c_ratio,
         fatou_reduction=f_ratio,
     )
+
+
+# ═══════════════════════════════════════════════════════════════
+#  §9b. PERSPECTIVE OR COMPACTION  (v1.2.0, correction CC-73)
+# ═══════════════════════════════════════════════════════════════
+#
+# The module's hierarchy names two restrictions of BB.  They are of
+# two different kinds (project note of 23 November 2026):
+#
+#   * The Hecke sign rule is a RELABELING.  It fixes only the write
+#     symbols of a state's two slots; moves and next states stay free.
+#     Every machine therefore embeds in a Hecke-compatible one by
+#     sending each state to an unused Hecke state of the same write
+#     type (hecke_relabel).  The rule costs states, keeps every run,
+#     and BB_Hecke on the unbounded tape is as uncomputable as BB.
+#   * The genus window is a COMPACTION.  It makes halting decidable
+#     and changes what halting means: leaving the window counts.  The
+#     value bb_genus(3) = 9 is reached by a machine that never halts
+#     on an unbounded tape (translated_cycle certifies it).
+
+WRITE_TYPES = {"eraser": (0, 0), "filler": (1, 1), "copier": (0, 1), "flipper": (1, 0)}
+"""The four write types of a state: (symbol written on reading 0, on reading 1)."""
+
+
+def hecke_write_options(q: int) -> tuple[frozenset, frozenset]:
+    """The writes the Hecke rule allows state q on reading 0 and on reading 1.
+
+    Slot (q, s) has Hecke index 2q + s + 1: a positive trace forces 0, a
+    negative one forces 1, a zero trace leaves the slot free.  Raises
+    ValueError beyond the 200-trace table, as hecke_sign does.
+    """
+    out = []
+    for sym in (0, 1):
+        sign = hecke_sign(hecke_constraint_index(q, sym))
+        out.append(frozenset({0}) if sign == HeckeSign.BOSONIC
+                   else frozenset({1}) if sign == HeckeSign.FERMIONIC
+                   else frozenset({0, 1}))
+    return out[0], out[1]
+
+
+def hecke_can_act_as(q: int, w0: int, w1: int) -> bool:
+    """Whether Hecke state q may write w0 on reading 0 and w1 on reading 1."""
+    a0, a1 = hecke_write_options(q)
+    return w0 in a0 and w1 in a1
+
+
+def write_type_census(n_hecke_states: int = 100) -> dict[str, int]:
+    """How many of the first Hecke states can act as each write type.
+
+    A free slot counts in every type it allows.  For the 100 states the
+    200-trace table covers: eraser 29, filler 32, copier 24, flipper 25.
+    """
+    return {name: sum(hecke_can_act_as(q, *w) for q in range(n_hecke_states))
+            for name, w in WRITE_TYPES.items()}
+
+
+@dataclass(frozen=True)
+class HeckeRelabeling:
+    """A machine relabeled into a Hecke-compatible one."""
+    machine: TuringMachine           # the Hecke-compatible machine
+    n_states: int                    # Hecke states used (highest index + 1)
+    mapping: dict[int, int]          # state of the original -> Hecke state
+    preamble: bool                   # True if two steps were prepended
+
+
+def hecke_relabel(tm: TuringMachine) -> HeckeRelabeling:
+    """Embed a machine in a Hecke-compatible one that makes the same run.
+
+    Each state goes to the least unused Hecke state (index 1 or more)
+    that may act as its write type.  The start state goes to Hecke
+    state 0 if that state may act as its type.  Otherwise a preamble is
+    prepended: Hecke state 0, an eraser (a_1 = 11, a_2 = 3), steps
+    right onto a blank, and a copier steps back into the image of the
+    start state.  The run on a blank tape is then the original's with
+    two steps in front: the same ones, steps + 2.
+
+    Every slot of the machine must be defined.  Raises ValueError if
+    the 200-trace table has too few states of a needed type.
+    """
+    n = tm.n_states
+    types = {}
+    for st in range(n):
+        if (st, 0) not in tm.transitions or (st, 1) not in tm.transitions:
+            raise ValueError(f"state {st} has an undefined slot; relabeling needs a complete table")
+        types[st] = (tm.transitions[(st, 0)].write, tm.transitions[(st, 1)].write)
+
+    table_states = len(HECKE_TRACES) // 2
+
+    def least_unused(w0, w1, used):
+        q = 1
+        while q in used or not hecke_can_act_as(q, w0, w1):
+            q += 1
+            if q >= table_states:
+                raise ValueError(
+                    f"the {len(HECKE_TRACES)}-trace table has too few Hecke states of write type "
+                    f"({w0}, {w1}) for this machine")
+        return q
+
+    used = {0}
+    mapping: dict[int, int] = {}
+    start_fits = hecke_can_act_as(0, *types[0])
+    if start_fits:
+        mapping[0] = 0
+    for st in range(n):
+        if st in mapping:
+            continue
+        mapping[st] = least_unused(*types[st], used)
+        used.add(mapping[st])
+    table: dict[tuple[int, int], Transition] = {}
+    if not start_fits:
+        copier = least_unused(0, 1, used)
+        used.add(copier)
+        table[(0, 0)] = Transition(0, Direction.RIGHT, copier)
+        table[(copier, 0)] = Transition(0, Direction.LEFT, mapping[0])
+    for (st, sym), tr in tm.transitions.items():
+        nxt = HALT_STATE if tr.next_state == HALT_STATE else mapping[tr.next_state]
+        table[(mapping[st], sym)] = Transition(tr.write, tr.move, nxt)
+    n_used = max(used) + 1
+    return HeckeRelabeling(machine=TuringMachine(n_used, table), n_states=n_used,
+                           mapping=mapping, preamble=not start_fits)
+
+
+def relabel_states_needed(n: int) -> int | None:
+    """Hecke states that suffice to relabel ANY n-state machine, inside the table.
+
+    The worst case has all n states of the rarest write type, and adds
+    Hecke state 0 and the preamble's copier.  None once the 200-trace
+    table runs out.  n = 2, 3, 4, 5, 10, 20 give 9, 15, 27, 28, 45, 89.
+    """
+    table_states = len(HECKE_TRACES) // 2
+    worst = 0
+    for w0, w1 in WRITE_TYPES.values():
+        q, count = 0, 0
+        while count < n:
+            q += 1
+            if q >= table_states:
+                return None
+            if hecke_can_act_as(q, w0, w1):
+                count += 1
+        worst = max(worst, q)
+    return worst + 2
+
+
+def classic_champion(n: int) -> TuringMachine:
+    """The step champions BB(2) and BB(4) and the three-state ones champion.
+
+    On a blank, unbounded tape they halt after 6, 14 and 107 steps with
+    4, 6 and 13 ones (Rado 1962; Lin and Rado 1965; Brady 1983).
+    """
+    L, R, H = Direction.LEFT, Direction.RIGHT, HALT_STATE
+    tables = {
+        2: {(0, 0): (1, R, 1), (0, 1): (1, L, 1), (1, 0): (1, L, 0), (1, 1): (1, R, H)},
+        3: {(0, 0): (1, R, 1), (0, 1): (1, R, H), (1, 0): (0, R, 2), (1, 1): (1, R, 1),
+            (2, 0): (1, L, 2), (2, 1): (1, L, 0)},
+        4: {(0, 0): (1, R, 1), (0, 1): (1, L, 1), (1, 0): (1, L, 0), (1, 1): (0, L, 2),
+            (2, 0): (1, R, H), (2, 1): (1, L, 3), (3, 0): (1, R, 3), (3, 1): (0, R, 0)},
+    }
+    if n not in tables:
+        raise ValueError("classic champions are stored for n = 2, 3 and 4")
+    return TuringMachine(n, {k: Transition(*v) for k, v in tables[n].items()})
+
+
+WINDOWED_CHAMPION_3 = {
+    (0, 0): (0, Direction.LEFT, 1), (0, 1): (0, Direction.LEFT, 0),
+    (1, 0): (0, Direction.LEFT, 2), (1, 1): (0, Direction.LEFT, 0),
+    (2, 0): (1, Direction.RIGHT, 1), (2, 1): (1, Direction.RIGHT, 2),
+}
+"""bb_genus(3)'s Hecke champion, as recorded on 23 November 2026: 9 ones
+in 27 steps inside the 13-cell window, which it leaves by the right edge.
+tests/test_cc73_busy_beaver_relabel.py recomputes it (slow)."""
+
+
+def windowed_champion_3() -> TuringMachine:
+    return TuringMachine(3, {k: Transition(*v) for k, v in WINDOWED_CHAMPION_3.items()})
+
+
+@dataclass(frozen=True)
+class TranslatedCycle:
+    """A certificate that a machine never halts on a blank, unbounded tape.
+
+    At step ``start_step`` the head stands on a cell it has never
+    visited, with every cell beyond it (in ``direction``) blank, in
+    ``state``, and with ``window`` on the cells just behind it (nearest
+    cell last).  ``period`` steps later the same holds ``shift`` cells
+    further on, and in between the head read nothing behind the
+    window.  The evolution is then the same forever, moved along.
+    """
+    start_step: int
+    period: int
+    shift: int
+    direction: int                   # +1: the cycle moves right; -1: left
+    state: int
+    window: tuple[int, ...]
+
+
+def translated_cycle(tm: TuringMachine, max_steps: int = 10_000,
+                     max_window: int = 8) -> TranslatedCycle | None:
+    """Search for a translated cycle of ``tm`` from the blank tape.
+
+    Returns a certificate, or None if the machine halts or none is
+    found within ``max_steps`` with a window of at most ``max_window``
+    cells.  None decides nothing.  Every certificate returned has
+    passed verify_translated_cycle.
+    """
+    tape: dict[int, int] = {}
+    head, state = 0, 0
+    positions: list[int] = []         # the head's position at each step so far
+    lo_seen = hi_seen = 0             # their extremes
+    seen: dict[tuple, int] = {}       # (direction, state, window) -> step of its last frontier event
+    for step in range(max_steps + 1):
+        for direction in (+1, -1):
+            # a frontier event: the head is on a cell beyond every cell visited before
+            if positions and not (head > hi_seen if direction == +1 else head < lo_seen):
+                continue
+            window = tuple(tape.get(head - direction * k, 0) for k in range(max_window, 0, -1))
+            key = (direction, state, window)
+            if key in seen:
+                step0 = seen[key]
+                head0 = positions[step0]
+                stretch = positions[step0:] + [head]
+                back = min(stretch) if direction == +1 else max(stretch)
+                if (head0 - back) * direction <= max_window and (head - head0) * direction > 0:
+                    cert = TranslatedCycle(step0, step - step0, (head - head0) * direction,
+                                           direction, state, window)
+                    if verify_translated_cycle(tm, cert):
+                        return _shrink_window(tm, cert)
+            seen[key] = step
+        tr = tm.transitions.get((state, tape.get(head, 0)))
+        if tr is None or tr.next_state == HALT_STATE:
+            return None
+        positions.append(head)
+        lo_seen, hi_seen = (head, head) if len(positions) == 1 else (min(lo_seen, head), max(hi_seen, head))
+        tape[head] = tr.write
+        head += 1 if tr.move == Direction.RIGHT else -1
+        state = tr.next_state
+    return None
+
+
+def _shrink_window(tm: TuringMachine, cert: TranslatedCycle) -> TranslatedCycle:
+    """The same cycle with the shortest window that still verifies, from the earliest step at which it does."""
+    best = cert
+    for w in range(len(cert.window) - 1, -1, -1):
+        trial = TranslatedCycle(cert.start_step, cert.period, cert.shift, cert.direction, cert.state,
+                                cert.window[len(cert.window) - w:])
+        if not verify_translated_cycle(tm, trial):
+            break
+        best = trial
+    while best.start_step >= best.period:
+        trial = TranslatedCycle(best.start_step - best.period, best.period, best.shift, best.direction,
+                                best.state, best.window)
+        if not verify_translated_cycle(tm, trial):
+            break
+        best = trial
+    return best
+
+
+def verify_translated_cycle(tm: TuringMachine, cert: TranslatedCycle) -> bool:
+    """Check a certificate symbolically, and that the machine reaches it.
+
+    Symbolic part: from the local configuration (the window behind the
+    head, blanks from the head on, everything behind the window
+    unknown), ``period`` steps must not halt, must not read an unknown
+    cell, and must end in the same state with the same window ``shift``
+    cells on, on a cell the cycle has not written, with blanks beyond.
+    Reaching part: the blank tape must arrive at that configuration at
+    ``start_step``.
+    """
+    d, w = cert.direction, len(cert.window)
+    if d not in (+1, -1) or cert.period < 1 or cert.shift < 1:
+        return False
+    # symbolic: positions relative to the head at the start; behind = -d side
+    cells = {-d * (w - i): cert.window[i] for i in range(w)}      # window, nearest cell last
+    head, state = 0, cert.state
+    furthest = 0                                                   # furthest cell touched on the d side
+    for _ in range(cert.period):
+        rel = head * d                                             # > = 0: at or beyond the start cell
+        if rel < -w:
+            return False                                           # read behind the window: unknown
+        sym = cells.get(head, 0)
+        tr = tm.transitions.get((state, sym))
+        if tr is None or tr.next_state == HALT_STATE:
+            return False
+        cells[head] = tr.write
+        furthest = max(furthest, rel)
+        head += 1 if tr.move == Direction.RIGHT else -1
+        state = tr.next_state
+    if state != cert.state or head * d != cert.shift or furthest >= cert.shift:
+        return False
+    if any(cells.get(head - d * (w - i), 0) != cert.window[i] for i in range(w)):
+        return False
+    # reaching: run the real machine to start_step and compare
+    tape: dict[int, int] = {}
+    pos, st = 0, 0
+    lo = hi = 0
+    for _ in range(cert.start_step):
+        tr = tm.transitions.get((st, tape.get(pos, 0)))
+        if tr is None or tr.next_state == HALT_STATE:
+            return False
+        tape[pos] = tr.write
+        pos += 1 if tr.move == Direction.RIGHT else -1
+        st = tr.next_state
+        lo, hi = min(lo, pos), max(hi, pos)
+    if st != cert.state:
+        return False
+    beyond_blank = all(v == 0 for c, v in tape.items() if (c - pos) * d >= 0)
+    window_ok = all(tape.get(pos - d * (w - i), 0) == cert.window[i] for i in range(w))
+    return beyond_blank and window_ok
 
 
 # ═══════════════════════════════════════════════════════════════

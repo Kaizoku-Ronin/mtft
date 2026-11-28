@@ -44,3 +44,13 @@ Everything after v1.0.0 shipped in v1.1.0 ([release notes](CHANGELOG_v110.md)). 
   least unit. At 143: v = η(τ)η(11τ)/(η(13τ)η(143τ)) carries ±6 and goes to −v, −13/v and 13/v under W₁₁, W₁₃ and W₁₄₃; the three
   two-against-two patterns have orders 5, 6 and 35. From the Wheeler note and records FF-23, FF-33 and FF-34.
 - Ledger entry `docs/tools/MU01_MODULAR_UNITS.md` (off the puzzle map); tests `test_mu01_modular_units.py`.
+
+## Wave 11 (2026-11-28): perspective or compaction, and CC-73
+
+- **CC-73**, a correction to `mtft.busy_beaver`'s hierarchy. "BB_Hecke … (computability: open)": the Hecke sign rule fixes write
+  symbols only, so every machine relabels into a Hecke-compatible one and BB_Hecke on the unbounded tape is as uncomputable as BB
+  (proved for n ≤ 20 inside the 200-trace table, conjectured beyond). `bb_genus(3) = 9` is a windowed value: its champion never halts
+  on an unbounded tape. The old lines stay; the correction is appended to the module's docstring. No computed value changes.
+- New in the module: `hecke_relabel`, `relabel_states_needed`, `write_type_census`, `classic_champion`, and a general non-halting
+  decider for translated cycles, `translated_cycle` with `verify_translated_cycle`. From the note of 23 November.
+- Ledger entry `docs/tools/BB01_RELABELING.md` (off the puzzle map); tests `test_cc73_busy_beaver_relabel.py`.
