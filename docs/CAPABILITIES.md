@@ -69,6 +69,7 @@ reviews to detect modules missing from this index.
 | [`mtft.marked_gas`](../src/mtft/marked_gas.py) | marked_gas.py — The Marked Primon Gas: a KMS construction for the | `Certified`, `z1`, `z2`, `zD_certified_interval` (+12 more in source) |
 | [`mtft.modular`](../src/mtft/modular.py) | Modular time field and SL(2,ℤ) geometry on the upper half-plane ℍ. | `sl2z_transform`, `reduce_to_fundamental`, `hyperbolic_distance`, `poincare_metric` (+1 more in source) |
 | [`mtft.modular_curve`](../src/mtft/modular_curve.py) | mtft.modular_curve | `CuspClass`, `VortexConfig`, `HeckeSpectrum`, `HomologyData` (+2 more in source) |
+| [`mtft.modular_units`](../src/mtft/modular_units.py) | mtft.modular_units — charges at the cusps: η-quotients on Γ₀(N) (v1.2.0, wave 10; ledger entry MU-01). | `divisors`, `prime_factors`, `is_squarefree`, `hall_divisors` (+12 more in source) |
 | [`mtft.moments`](../src/mtft/moments.py) | Tano weight moments — closed forms for the arithmetic ensemble | `sieve_primes`, `primesum_logk`, `rep_mul`, `S_r` (+18 more in source) |
 | [`mtft.monster_hash`](../src/mtft/monster_hash.py) | MonsterHash — SL(2,Z)-Sponge Hash Function | `MonsterHash`, `compare_hashes` |
 | [`mtft.music`](../src/mtft/music.py) | MTFT Music Module — Arithmetic Sonification Engine | `VacuumSonifier`, `ModularScale`, `Note`, `Phrase` (+4 more in source) |

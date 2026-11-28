@@ -35,3 +35,12 @@ Everything after v1.0.0 shipped in v1.1.0 ([release notes](CHANGELOG_v110.md)). 
   curvature eigenvalues and the hold of τ from a D curve. The classes are checked against `mtft.maass.trace`'s frozen weights
   per trace. Not the glueball fit's `mtft.maass.glueballs.twist_energy` (GB-02).
 - Ledger entry `docs/tools/TE01_TWIST_ENERGY.md` (off the puzzle map); tests `test_te01_twist_energy.py`.
+
+## Wave 10 (2026-11-28): charges at the cusps
+
+- `mtft.modular_units` (MU-01): η-quotients on Γ₀(N) with Ligozat's conditions and cusp orders; the Atkin–Lehner image with its exact
+  constant from Dedekind sums; the lattice of modular units; for squarefree N the cuspidal group as cuspidal divisors modulo unit
+  divisors, a third route beside `mtft.cuspidal`'s two (they agree at 15, 33, 35, 105 and 143); the order of a charge pattern and its
+  least unit. At 143: v = η(τ)η(11τ)/(η(13τ)η(143τ)) carries ±6 and goes to −v, −13/v and 13/v under W₁₁, W₁₃ and W₁₄₃; the three
+  two-against-two patterns have orders 5, 6 and 35. From the Wheeler note and records FF-23, FF-33 and FF-34.
+- Ledger entry `docs/tools/MU01_MODULAR_UNITS.md` (off the puzzle map); tests `test_mu01_modular_units.py`.
