@@ -161,7 +161,7 @@ The atlas trace terminates at **external SM reference inputs**. Its data is
 not presented as an arithmetic derivation. A passed software test verifies its
 stated calculation, not an unrestricted claim of physical validity.
 
-For the current v1.1.x research line (v1.1.0 adds the Maass spectrum of Γ₀(143), the closed lines of its unit tangent bundle, the lattice comparison with its sealed forecasts, the Modular Plane's kernel and knotted weak fields, listed in [the v1.1.0 changelog](docs/changelog/CHANGELOG_v110.md); v1.0.0 shipped the matter programme, Matter-01 to GC-02 with the corrections CC-36 to CC-70, and Sphereland, listed in [the v1.0.0 changelog](docs/changelog/CHANGELOG_v100.md); the parent-action gates, the blow-up branch and CC-35 came in [v0.34.0](docs/changelog/CHANGELOG_v0340.md), and later work goes to [Unreleased](docs/changelog/UNRELEASED.md)), start with:
+For the current v1.2.x research line (v1.2.0 adds the twist space of X₀(143) and its landscape, charges at the cusps, the four seats, the heights and the Higgs on the curve, the flavour floors, the forecast ledger and the RH upgrades, listed in [the v1.2.0 changelog](docs/changelog/CHANGELOG_v120.md); v1.1.0 added the Maass spectrum of Γ₀(143), the closed lines of its unit tangent bundle, the lattice comparison with its sealed forecasts, the Modular Plane's kernel and knotted weak fields, listed in [the v1.1.0 changelog](docs/changelog/CHANGELOG_v110.md); v1.0.0 shipped the matter programme, Matter-01 to GC-02 with the corrections CC-36 to CC-70, and Sphereland, listed in [the v1.0.0 changelog](docs/changelog/CHANGELOG_v100.md); the parent-action gates, the blow-up branch and CC-35 came in [v0.34.0](docs/changelog/CHANGELOG_v0340.md), and later work goes to [Unreleased](docs/changelog/UNRELEASED.md)), start with:
 
 - [Matter programme map](docs/SM/MATTER_PUZZLE_MAP.md) and [ledger](docs/SM/MATTER_LEDGER.md):
   the pieces of the Standard-Model-building programme in dependency order, and
@@ -175,6 +175,15 @@ For the current v1.1.x research line (v1.1.0 adds the Maass spectrum of Γ₀(14
 - [Wave C gates](docs/SM/WAVE_C_GATES.md),
   [chirality register](docs/SM/R2C01_CHIRALITY_REGISTER.md) and
   [product-surface register](docs/SM/R2C07_PRODUCT_SURFACE_REGISTER.md).
+- New in v1.2.0, *Twists, charges at the cusps and the Higgs on the curve*:
+  the twist space and its landscape in `mtft.lines` — [twists](docs/tools/ZT01_TWISTS.md), [the intersection form](docs/tools/IF01_INTERSECTION.md),
+  [walls](docs/tools/WL01_WALLS.md), [the twist energy](docs/tools/TE01_TWIST_ENERGY.md) and [its eight symmetries](docs/tools/TS01_TWIST_SYMMETRIES.md) — with
+  [twist costs](docs/tools/TC01_TWIST_COSTS.md) and [genus signs](docs/tools/KN01_GENUS_SIGNS.md); [charges at the cusps](docs/tools/MU01_MODULAR_UNITS.md)
+  (`mtft.modular_units`) and [the four seats](docs/tools/SE01_SEATS.md) (`mtft.seats`); [heights](docs/tools/HT01_HEIGHTS.md),
+  [the Higgs zero mode](docs/tools/ZM01_ZERO_MODE.md) and [the flavour floors](docs/tools/FO01_FLAVOUR_FLOORS.md); [the visibility law](docs/tools/VS01_VISIBILITY.md),
+  [CC-73](docs/tools/BB01_RELABELING.md), [the forecast ledger](docs/tools/FC01_FORECASTS.md) (`mtft.forecasts`), and [CC-74 and CC-75](docs/tools/RS01_RH_STATUS.md)
+  (`mtft.rh_status`): the Lean proof of RH certified on 21 November 2026 makes the package's RH-conditional statements theorems, each with a tag
+  for the external proof. None of that proof is MTFT's work, and GL(2) stays conditional.
 - New in v1.1.0:
   [the Maass spectrum of Γ₀(143)](docs/SM/MA01_MAASS_SPECTRUM.md) (`mtft.maass`: 41 cusp forms below R = 2 and 42 of the η-twist below R = 1.8 by
   Hejhal's method, with completeness gated by trace formulas below R = 1.959 and 1.607); [the closed lines](docs/SM/LN01_CLOSED_LINES.md) (`mtft.lines`: thirty integers for every closed
