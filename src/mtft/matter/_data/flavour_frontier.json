@@ -1,0 +1,578 @@
+{
+ "_about": "Frozen tables of the flavour-floor experiments FF-29 to FF-35 (MTFT Python project, claude/experiments/), transcribed from the records' results sections on 28 Nov 2026 for mtft.matter.flavour_floors (FO-01). Not recomputed: the records' optimisation scripts are not in the project. Every number is the record's own; classes and hypotheses as the records state them.",
+ "provenance": {
+  "FF-29": {
+   "path": "claude/experiments/FF29_Tails_Plan.md",
+   "registered": "2026-11-25 18:48:30 EST",
+   "results": "2026-11-25 19:07:00 EST",
+   "corrected_by": "FF-30, appended 2026-11-25 20:03:26 EST"
+  },
+  "FF-30": {
+   "path": "claude/experiments/FF30_Top_Lever_Plan.md",
+   "registered": "2026-11-25 19:22:05 EST",
+   "results": "2026-11-25 20:02:10 EST"
+  },
+  "FF-31": {
+   "path": "claude/experiments/FF31_Higgs_Split_Plan.md",
+   "registered": "2026-11-26 15:46:04 EST",
+   "results": "2026-11-26 16:14:22 EST"
+  },
+  "FF-33": {
+   "path": "claude/experiments/FF33_Full_Fit_Plan.md",
+   "registered": "2026-11-27 00:50:57 EST",
+   "results": "2026-11-27 05:20:06 EST"
+  },
+  "FF-34": {
+   "path": "claude/experiments/FF34_Pair_Mass_Plan.md"
+  },
+  "FF-35": {
+   "path": "claude/experiments/FF35_Third_Height_Plan.md",
+   "registered": "2026-11-27 21:54:22 EST",
+   "results": "2026-11-27 23:22:33 EST"
+  }
+ },
+ "hypotheses": {
+  "FF30-H1": "y_t = y_loc |H_u(P2)|_can with y_loc <= 0.70, the ledger's marginal local coupling for a Higgs of canonical size 1 (TP-2, YB-01); y_b/y_t = kappa |H_d(P2)|/|H_u(P2)| with kappa = 1.",
+  "FF31-H1": "On the fixed path each Higgs doublet is the zero mode of its line's one-dimensional supersymmetric mechanics, so its lever is eta = eta0 e^s with s = Re(e^{-i theta} Dh). Did not survive in two dimensions (FF-32: heights move the Higgs onto the zeros of its line's height).",
+  "FF33-H1": "Both Higgs doublets are TP-4-type curve-constant classes; FF-32's two-dimensional zero mode gives the lever Lambda_F(A) and the home value C_F(A); matter tails read path e-folds.",
+  "FF35-H1": "The matter stacks c and A1 get a third height component along a fixed form F_m scaled to one path e-fold; the Higgs stacks keep h_L = 0, h_A2 = z F_u, h_B = w F_d."
+ },
+ "T0": {
+  "_source": "FF-29 T3 and FF-31 T1: the unshortened tail at the Fricke home, AG-01's curved kernel and FA-2's flat image sum; multiply by best_jets for the most favourable jets",
+  "curved 230": 0.0399,
+  "flat 230": 0.0468,
+  "curved 280": 0.0328,
+  "flat 280": 0.0384,
+  "best_jets": 1.187
+ },
+ "constants": {
+  "_source": "FF-29 (V_ub window, DS-2/TL-3), FF-30 S2 (rho = LB-01's Yukawa ratio y_b/y_t at the b-tau crossing; y_t(SM) by LB-01's one-loop running; y_loc)",
+  "c_window": [
+   0.35,
+   0.45
+  ],
+  "rho_bt": 0.0149,
+  "y_t_SM_crossing": 0.6953,
+  "crossing_GeV": 1120000.0,
+  "y_loc": 0.7,
+  "y_t_threshold_R1": 0.5
+ },
+ "FF-30 exact floors": {
+  "_columns": [
+   "floor",
+   "FF-29 small angles",
+   "exact",
+   "r met, best jets, curved",
+   "r met, best jets, flat"
+  ],
+  "rows": [
+   [
+    "charm (Level 0)",
+    0.0602,
+    0.0604,
+    181,
+    212
+   ],
+   [
+    "strange (Level 0)",
+    0.1387,
+    0.1414,
+    77,
+    94
+   ],
+   [
+    "muon (Level 0)",
+    0.2439,
+    0.2593,
+    42,
+    58
+   ],
+   [
+    "Level 1",
+    0.1387,
+    0.1414,
+    77,
+    94
+   ],
+   [
+    "Level 2",
+    0.4366,
+    0.491,
+    22,
+    37
+   ],
+   [
+    "Level 2, no dressing",
+    0.4991,
+    0.5111,
+    21,
+    36
+   ],
+   [
+    "Level 3, quarks",
+    0.777,
+    0.7775,
+    14,
+    28
+   ],
+   [
+    "Level 3",
+    3.48,
+    2.92,
+    3.7,
+    13.7
+   ]
+  ]
+ },
+ "FF-30 one profile": {
+  "_columns": [
+   "level",
+   "y_t max r230 curved",
+   "flat",
+   "r280 curved",
+   "flat",
+   "y_t>=0.5 r below curved",
+   "flat",
+   "y_t>=0.695 r below curved",
+   "flat"
+  ],
+  "rows": [
+   [
+    "1",
+    0.76,
+    0.92,
+    0.6,
+    0.73,
+    330,
+    387,
+    249,
+    291
+   ],
+   [
+    "2",
+    0.19,
+    0.22,
+    0.15,
+    0.18,
+    95,
+    114,
+    72,
+    89
+   ],
+   [
+    "3, quarks",
+    0.12,
+    0.14,
+    0.1,
+    0.11,
+    60,
+    76,
+    45,
+    61
+   ],
+   [
+    "3",
+    0.03,
+    0.035,
+    0.025,
+    0.029,
+    16,
+    31,
+    12,
+    26
+   ]
+  ]
+ },
+ "FF-30 two profiles, r = 230": {
+  "_columns": [
+   "level",
+   "y_t max curved",
+   "flat",
+   "eta_u curved",
+   "flat",
+   "eta_d curved",
+   "flat",
+   "tan beta curved",
+   "flat",
+   "y_t needed",
+   "R2 curved",
+   "flat",
+   "theta_R^d deg"
+  ],
+  "rows": [
+   [
+    "1",
+    1.96,
+    2.21,
+    1.27,
+    1.09,
+    3.6,
+    3.0,
+    21,
+    23,
+    0.7,
+    2.82,
+    3.18,
+    9.4
+   ],
+   [
+    "2",
+    1.96,
+    2.21,
+    1.27,
+    1.09,
+    33.3,
+    28.4,
+    1.91,
+    2.0,
+    0.78,
+    2.5,
+    2.85,
+    57.6
+   ],
+   [
+    "3, quarks",
+    1.96,
+    2.21,
+    1.27,
+    1.09,
+    16.4,
+    14.0,
+    3.97,
+    4.16,
+    0.72,
+    2.74,
+    3.09,
+    37.8
+   ],
+   [
+    "3",
+    1.77,
+    2.04,
+    1.43,
+    1.22,
+    29.2,
+    24.9,
+    2.43,
+    2.49,
+    0.75,
+    2.35,
+    2.72,
+    47.7
+   ]
+  ],
+  "eta_u T0": {
+   "levels 1, 2, 3 quarks": 0.060384,
+   "level 3": 0.0677,
+   "with b-tau imposed (post-run b)": 0.0801
+  }
+ },
+ "FF-30 heights at the optimum (e-folds)": {
+  "_columns": [
+   "level",
+   "Q",
+   "u^c",
+   "d^c",
+   "l, e^c",
+   "nu^c",
+   "H_u",
+   "H_d"
+  ],
+  "rows": [
+   [
+    "2",
+    0,
+    0,
+    3.61,
+    1.81,
+    1.81,
+    0,
+    3.61
+   ],
+   [
+    "3",
+    0.23,
+    0,
+    3.58,
+    1.67,
+    1.9,
+    0.23,
+    3.35
+   ]
+  ]
+ },
+ "FF-31 R2 ratio (y_t), b-tau on": {
+  "_columns": [
+   "A_min",
+   "L2 r230 curved",
+   "flat",
+   "L2 r280 curved",
+   "flat",
+   "L3 r230 curved",
+   "flat",
+   "L3 r280 curved",
+   "flat"
+  ],
+  "rows": [
+   [
+    0,
+    2.12,
+    2.5,
+    1.69,
+    2.03,
+    2.06,
+    2.44,
+    1.65,
+    1.98
+   ],
+   [
+    0.5,
+    1.59,
+    1.92,
+    1.26,
+    1.52,
+    1.57,
+    1.89,
+    1.25,
+    1.5
+   ],
+   [
+    1,
+    0.92,
+    1.11,
+    0.73,
+    0.88,
+    0.91,
+    1.09,
+    0.72,
+    0.87
+   ]
+  ],
+  "y_t": [
+   [
+    0,
+    1.49,
+    1.76,
+    1.19,
+    1.43,
+    1.49,
+    1.76,
+    1.19,
+    1.42
+   ],
+   [
+    0.5,
+    1.11,
+    1.34,
+    0.88,
+    1.07,
+    1.11,
+    1.34,
+    0.88,
+    1.07
+   ],
+   [
+    1,
+    0.64,
+    0.77,
+    0.51,
+    0.61,
+    0.64,
+    0.77,
+    0.51,
+    0.61
+   ]
+  ],
+  "split eta_d/eta_u": {
+   "level 2": 7.8,
+   "level 3": 17.1
+  },
+  "|h_B - h_A2| at A_min = 0": {
+   "level 2": 2.33,
+   "level 3": 3.54
+  },
+  "largest A_min keeping R2": {
+   "curved": {
+    "167": 1.0,
+    "230": 0.75,
+    "280": 0.5,
+    "306": 0.5
+   },
+   "flat": {
+    "167": 1.0,
+    "230": 1.0,
+    "280": 0.75,
+    "306": 0.75
+   }
+  }
+ },
+ "FF-34 frontier C, curved 230": {
+  "_columns": [
+   "m",
+   "f11(tau)",
+   "Bergman direction"
+  ],
+  "rows": [
+   [
+    0.1,
+    1.216,
+    1.135
+   ],
+   [
+    0.25,
+    0.99,
+    0.786
+   ],
+   [
+    0.5,
+    0.984,
+    0.731
+   ]
+  ]
+ },
+ "FF-35 T2 best over floors >= m": {
+  "_columns": [
+   "point",
+   "m",
+   "ratio",
+   "y_t",
+   "FF-34 ratio"
+  ],
+  "rows": [
+   [
+    "curved 230",
+    0.1,
+    1.155,
+    0.84,
+    0.948
+   ],
+   [
+    "curved 230",
+    0.25,
+    0.958,
+    0.69,
+    0.948
+   ],
+   [
+    "curved 230",
+    0.5,
+    0.927,
+    0.67,
+    0.594
+   ],
+   [
+    "flat 230",
+    0.1,
+    1.634,
+    1.21,
+    1.338
+   ],
+   [
+    "flat 230",
+    0.25,
+    1.503,
+    1.1,
+    1.164
+   ],
+   [
+    "flat 230",
+    0.5,
+    1.133,
+    0.81,
+    0.811
+   ],
+   [
+    "curved 280",
+    0.1,
+    0.733,
+    0.53,
+    0.665
+   ],
+   [
+    "curved 280",
+    0.25,
+    0.662,
+    0.48,
+    0.448
+   ],
+   [
+    "curved 280",
+    0.5,
+    0.549,
+    0.39,
+    0.435
+   ],
+   [
+    "flat 280",
+    0.1,
+    1.057,
+    0.77,
+    0.863
+   ],
+   [
+    "flat 280",
+    0.25,
+    0.863,
+    0.62,
+    0.863
+   ],
+   [
+    "flat 280",
+    0.5,
+    0.843,
+    0.6,
+    0.56
+   ]
+  ]
+ },
+ "FF-35 R1 the top's frontier": {
+  "_columns": [
+   "point",
+   "largest m afforded",
+   "y_t there",
+   "ratio there",
+   "margin up to m",
+   "FF-34 largest m",
+   "FF-34 margin up to m"
+  ],
+  "rows": [
+   [
+    "curved 230",
+    0.5,
+    0.67,
+    0.93,
+    0.1,
+    0.25,
+    null
+   ],
+   [
+    "flat 230",
+    0.5,
+    0.8,
+    1.12,
+    0.5,
+    0.5,
+    0.25
+   ],
+   [
+    "curved 280",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    "flat 280",
+    0.5,
+    0.6,
+    0.84,
+    0.1,
+    0.25,
+    null
+   ]
+  ],
+  "_note": "curved 280 affords nothing on the third mesh; on fourth-mesh tables it affords m = 0.1 by a hair (FF-35 5.7(a), post-run, DIAGNOSTIC)"
+ }
+}

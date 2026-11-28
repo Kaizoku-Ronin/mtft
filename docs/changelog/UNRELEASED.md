@@ -103,3 +103,15 @@ Everything after v1.0.0 shipped in v1.1.0 ([release notes](CHANGELOG_v110.md)). 
   from the Weierstrass models of 143a1 and 11a1, and the Bergman kernel, its seat shares, its direction and correlations. From
   records FF-24 and FF-28.
 - Ledger entry `docs/tools/SE01_SEATS.md` (off the puzzle map); tests `test_se01_seats.py` (one of them slow).
+
+## Wave 17 (2026-11-28): flavour floors
+
+- `mtft.matter.flavour_floors` (FO-01) covers the induced texture [[0, a], [b, 1]] by its exact singular value decomposition, and
+  FF-29's small-angle forms beside it. It gives the Level-0 floors √q/(1 − q) and FF-29's Level-2 closed form, and V_cb and V_ub's c
+  from the left angles. It holds the Higgs lever's Bergman bound, with the cusp–home overlap from `mtft.seats`, and the top, tan β
+  and the b–τ ratio as singular values [hypothesis FF30-H1]. It gives the eight lines' e-folds from stack heights and FF-31's split
+  budget, and FF-33's lever surplus and its thresholds. The top's frontier is frozen as tables with provenance
+  (`matter/_data/flavour_frontier.json`): FF-30's exact floors, one- and two-profile tables and heights; FF-31's R2 table; FF-34's
+  frontier; FF-35's fit and its R1 table. With the frozen tails the bound reproduces FF-30's two-profile y_t,max at all four points.
+  From records FF-29 to FF-31 and FF-33 to FF-35.
+- Ledger entry `docs/tools/FO01_FLAVOUR_FLOORS.md` (off the puzzle map); tests `test_fo01_flavour_floors.py`.
