@@ -54,3 +54,12 @@ Everything after v1.0.0 shipped in v1.1.0 ([release notes](CHANGELOG_v110.md)). 
 - New in the module: `hecke_relabel`, `relabel_states_needed`, `write_type_census`, `classic_champion`, and a general non-halting
   decider for translated cycles, `translated_cycle` with `verify_translated_cycle`. From the note of 23 November.
 - Ledger entry `docs/tools/BB01_RELABELING.md` (off the puzzle map); tests `test_cc73_busy_beaver_relabel.py`.
+
+## Wave 12 (2026-11-28): the visibility law
+
+- `mtft.visibility` (VS-01): the depth log(1/X*) = (log|c_ρ₁| − log|c_ρ′|)/δ ≈ π(γ − γ₁)/(2δ) at which a zero at ½ + δ + iγ would
+  first show in Th 1's 𝒟, by direct evaluation and by a rigorous bracket valid at any height; and the first index at which such a
+  quadruplet would turn a Li coefficient negative, by scan and by closed form. At the verified height 3 × 10¹²: log₁₀(1/y) above
+  4.18 × 10¹², and n ≈ 1.19 × 10²⁷. Statements about what the diagnostics can see, not about the hypothesis. From the RH path
+  assessment of 20 November.
+- Ledger entry `docs/tools/VS01_VISIBILITY.md` (off the puzzle map); tests `test_vs01_visibility.py`.

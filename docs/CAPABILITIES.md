@@ -83,6 +83,7 @@ reviews to detect modules missing from this index.
 | [`mtft.thetafun`](../src/mtft/thetafun.py) | Numerical genus-g theta functions with characteristics for X0(143). | `char_to_ab`, `lll_reduce_gram`, `siegel_ready`, `reduce_char` (+7 more in source) |
 | [`mtft.tower`](../src/mtft/tower.py) | MTFT Multi-N Tower: Yang-Mills Confinement Landscape | `tower_stiffness`, `even_n_universality`, `confinement_boundary`, `phase_transition_scaling` (+5 more in source) |
 | [`mtft.verify`](../src/mtft/verify.py) | MTFT Verification Scorecard | `Prediction`, `gauge_sector`, `higgs_sector`, `mass_ratios` (+5 more in source) |
+| [`mtft.visibility`](../src/mtft/visibility.py) | mtft.visibility — how far the package's RH diagnostics can see (v1.2.0, wave 12; ledger entry VS-01). | `log_abs_coefficient`, `log_abs_coefficient_bracket`, `visibility_depth`, `visibility_depth_leading` (+4 more in source) |
 | [`mtft.viz`](../src/mtft/viz.py) | MTFT Visualization Helpers | `stiffness_landscape`, `hosotani_potential_plot`, `rotation_curve_plot`, `koide_manifold_3d` (+3 more in source) |
 | [`mtft.weil`](../src/mtft/weil.py) | mtft.weil -- Gabor-compressed Weil explicit-formula form (CANDIDATE, W1). | `Window`, `gabor`, `prime_powers`, `nu_parts` (+8 more in source) |
 | [`mtft.x0_143`](../src/mtft/x0_143.py) | The Modular Curve X₀(143): Arithmetic Stage of MTFT | `EllipticCurve143a1`, `hecke_polynomial_f2_T2`, `hecke_polynomial_f3_T2`, `hecke_polynomial_f2_T3` (+12 more in source) |
